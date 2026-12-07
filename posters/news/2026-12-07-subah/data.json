@@ -1,0 +1,31 @@
+{
+ "slot": "morning",
+ "date_hi": "7 दिसंबर 2026 · सोमवार",
+ "kicker": "MARKET OPEN",
+ "headline": "Market हरे निशान में खुला",
+ "headline_accent": "IT और Pharma सबसे आगे",
+ "stats": [
+  {
+   "label": "SENSEX",
+   "value": "83,967.50",
+   "change": "+170.56 (0.20%)",
+   "dir": "up"
+  },
+  {
+   "label": "NIFTY 50",
+   "value": "25,744",
+   "change": "+45.10 (0.18%)",
+   "dir": "up"
+  }
+ ],
+ "points": [
+  "शुक्रवार को RBI ने Repo Rate 0.50% बढ़ाकर 6% किया, फिर भी Market संभला हुआ है",
+  "विदेशी निवेशक (FII) दो दिन से बेच रहे हैं, इसलिए तेज़ी सीमित है",
+  "बुधवार को US Fed का फैसला आएगा, अब सबकी नज़र उसी पर"
+ ],
+ "source": "स्रोत: PTI (Free Press Journal) · 7 Dec 2026, सुबह 9:18 के भाव",
+ "learn": {
+  "term": "Repo Rate",
+  "meaning": "वो ब्याज़ दर जिस पर RBI बैंकों को पैसा देता है। ये बढ़े तो Loan और EMI महँगे हो सकते हैं।"
+ }
+}
