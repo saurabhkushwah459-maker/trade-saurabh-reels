@@ -1,0 +1,22 @@
+{
+ "slot": "afternoon",
+ "date_hi": "7 दिसंबर 2026 · सोमवार",
+ "kicker": "IPO WATCH",
+ "headline": "Encube IPO का आख़िरी दिन",
+ "headline_accent": "4 गुना भर चुका है",
+ "stats": [
+  {"label": "कुल SUBSCRIPTION", "value": "4.02x", "change": "सुबह 10:20 तक", "dir": "up"},
+  {"label": "RETAIL", "value": "1.92x", "change": "NII 12.34x", "dir": "up"},
+  {"label": "PRICE BAND", "value": "₹625–657", "change": "Lot: 22 शेयर", "dir": "flat"}
+ ],
+ "points": [
+  "आज बोली लगाने का आख़िरी दिन, Listing 10 दिसंबर को NSE-BSE पर",
+  "कम से कम ₹14,454 लगेंगे (22 शेयर), Allotment 8 दिसंबर को",
+  "₹2,830 करोड़ का पूरा IPO OFS है, पैसा पुराने शेयरहोल्डर्स को जाएगा"
+ ],
+ "learn": {
+  "term": "Subscription (4x)",
+  "meaning": "जितने शेयर बिकने रखे, उससे 4 गुना की बोली आ चुकी है। जितना ज़्यादा subscription, उतना Allotment मिलना मुश्किल।"
+ },
+ "source": "स्रोत: IIFL (indiainfoline.com) · 7 Dec 2026, 10:57 AM"
+}
