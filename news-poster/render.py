@@ -25,9 +25,9 @@ HERE = Path(__file__).resolve().parent
 FONTS = HERE / "fonts"
 
 SLOTS = {
-    "morning":   {"label": "☀️ सुबह की ख़बर", "accent": "#FACC15", "accent2": "#F59E0B"},
-    "afternoon": {"label": "🌤️ दोपहर अपडेट", "accent": "#38BDF8", "accent2": "#0EA5E9"},
-    "evening":   {"label": "🌙 शाम का हाल",  "accent": "#A78BFA", "accent2": "#8B5CF6"},
+    "morning":   {"label": "☀️ सुबह की ख़बर", "accent": "#EF4444", "accent2": "#B91C1C"},
+    "afternoon": {"label": "🌤️ दोपहर अपडेट", "accent": "#EF4444", "accent2": "#B91C1C"},
+    "evening":   {"label": "🌙 शाम का हाल",  "accent": "#EF4444", "accent2": "#B91C1C"},
 }
 DIR = {"up": ("#22C55E", "▲"), "down": ("#EF4444", "▼"), "flat": ("#9CA3AF", "●")}
 
@@ -65,25 +65,25 @@ def poster_html(d, mode):
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 {font_css()}
 *{{margin:0;padding:0;box-sizing:border-box}}
-body{{width:{W}px;height:{H}px;background:#0B0F17;color:#F3F4F6;font-family:MuktaL,MuktaD,sans-serif;position:relative;overflow:hidden}}
+body{{width:{W}px;height:{H}px;background:linear-gradient(160deg,#2A0A0C 0%,#12070A 45%,#0B0F17 100%);color:#F3F4F6;font-family:MuktaL,MuktaD,sans-serif;position:relative;overflow:hidden}}
 .grid{{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:54px 54px}}
 .glow{{position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,{s['accent']}26,transparent 65%);top:-380px;right:-320px}}
 .bar{{position:absolute;left:0;top:0;width:100%;height:12px;background:linear-gradient(90deg,{s['accent']},{s['accent2']})}}
 .wrap{{position:relative;padding:{'54px 64px' if sq else '66px 72px'};height:100%;display:flex;flex-direction:column}}
 .top{{display:flex;justify-content:space-between;align-items:center}}
-.tag{{background:#FACC15;color:#0B0F17;font-weight:800;font-size:{'24px' if sq else '27px'};letter-spacing:3px;padding:7px 18px;border-radius:8px}}
+.tag{{background:#DC2626;color:#fff;font-weight:800;font-size:{'24px' if sq else '27px'};letter-spacing:3px;padding:7px 18px;border-radius:8px}}
 .slot{{border:2px solid {s['accent']};color:{s['accent']};font-weight:800;font-size:{'26px' if sq else '30px'};padding:5px 18px;border-radius:40px}}
 .meta{{margin-top:{'26px' if sq else '36px'};display:flex;gap:16px;align-items:center;font-size:{'24px' if sq else '28px'};color:#9CA3AF;font-weight:700}}
 .live{{display:inline-flex;align-items:center;gap:8px;color:#EF4444;letter-spacing:2px}}
-.live i{{width:12px;height:12px;border-radius:50%;background:#EF4444;display:inline-block}}
+.live i{{width:12px;height:12px;border-radius:50%;background:#EF4444;box-shadow:0 0 12px #EF4444;display:inline-block}}
 h1{{margin-top:{'10px' if sq else '14px'};font-size:{'66px' if sq else '82px'};line-height:1.12;font-weight:800}}
 h1 span{{color:{s['accent']}}}
 .stats{{margin-top:{'26px' if sq else '36px'};display:grid;grid-template-columns:repeat({max(1, len(stats))},1fr);gap:18px}}
-.stat{{background:#111827;border-radius:18px;padding:{'16px 20px' if sq else '20px 24px'};border-top:6px solid}}
+.stat{{background:rgba(17,24,39,.85);border-radius:18px;padding:{'16px 20px' if sq else '20px 24px'};border-top:6px solid}}
 .sl{{font-size:{'22px' if sq else '24px'};color:#9CA3AF;font-weight:800;letter-spacing:2px}}
 .sv{{font-size:{'40px' if sq else '46px'};font-weight:800;line-height:1.15}}
 .sc{{font-size:{'24px' if sq else '28px'};font-weight:800}}
-.box{{margin-top:{'24px' if sq else '34px'};background:#111827;border:2px solid #1F2937;border-radius:22px;padding:{'20px 26px' if sq else '26px 32px'}}}
+.box{{margin-top:{'24px' if sq else '34px'};background:rgba(17,24,39,.85);border:2px solid #7F1D1D;border-radius:22px;padding:{'20px 26px' if sq else '26px 32px'}}}
 .bt{{font-size:{'28px' if sq else '32px'};font-weight:800;color:{s['accent']}}}
 ul{{list-style:none;margin-top:8px}}
 li{{font-size:{'28px' if sq else '32px'};line-height:1.4;margin-top:8px;display:flex;gap:14px;align-items:flex-start}}
@@ -94,7 +94,7 @@ li{{font-size:{'28px' if sq else '32px'};line-height:1.4;margin-top:8px;display:
 .lm b{{color:#fff}}
 .foot{{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:20px}}
 .src{{font-size:{'20px' if sq else '23px'};color:#6B7280;line-height:1.45}}
-.h{{color:#FACC15;font-weight:800;font-size:{'30px' if sq else '34px'};white-space:nowrap}}
+.h{{color:#F87171;font-weight:800;font-size:{'30px' if sq else '34px'};white-space:nowrap}}
 </style></head><body><div class="grid"></div><div class="glow"></div><div class="bar"></div>
 <div class="wrap">
  <div class="top"><div class="tag">TRADE SAURABH</div><div class="slot">{esc(s['label'])}</div></div>
@@ -112,17 +112,17 @@ def story_html(d, square_uri):
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 {font_css()}
 *{{margin:0;padding:0;box-sizing:border-box}}
-body{{width:1080px;height:1920px;background:#0B0F17;font-family:MuktaL,MuktaD,sans-serif;color:#fff;position:relative;overflow:hidden}}
+body{{width:1080px;height:1920px;background:linear-gradient(170deg,#3A0A0E 0%,#14070A 50%,#0B0F17 100%);font-family:MuktaL,MuktaD,sans-serif;color:#fff;position:relative;overflow:hidden}}
 .halo{{position:absolute;left:-200px;top:330px;width:1480px;height:1200px;background:radial-gradient(ellipse at center,{s['accent']}30,transparent 60%)}}
 .grid{{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:60px 60px}}
 .head{{position:absolute;top:250px;width:100%;text-align:center}}
-.head .a{{display:inline-block;background:{s['accent']};color:#0B0F17;font-weight:800;font-size:44px;padding:10px 34px;border-radius:50px}}
+.head .a{{display:inline-block;background:{s['accent']};color:#fff;font-weight:800;font-size:44px;padding:10px 34px;border-radius:50px}}
 .head .b{{margin-top:22px;font-size:40px;font-weight:700;color:#D1D5DB}}
 .card{{position:absolute;left:40px;top:430px;width:1000px;height:1000px;border-radius:36px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 4px {s['accent']}}}
 .card img{{width:100%;height:100%;display:block}}
 .foot{{position:absolute;top:1500px;width:100%;text-align:center}}
 .foot .f{{font-size:42px;font-weight:800}}
-.foot .f span{{color:#FACC15}}
+.foot .f span{{color:#F87171}}
 .foot .g{{margin-top:14px;font-size:32px;color:#9CA3AF;font-weight:700}}
 </style></head><body><div class="halo"></div><div class="grid"></div>
 <div class="head"><div class="a">📰 आज की ख़बर</div><div class="b">{esc(d.get('date_hi'))}</div></div>
