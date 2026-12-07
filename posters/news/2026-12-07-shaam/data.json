@@ -1,0 +1,22 @@
+{
+ "slot": "evening",
+ "date_hi": "7 दिसंबर 2026 · सोमवार",
+ "kicker": "CLOSING BELL",
+ "headline": "Sensex 468 अंक उछला",
+ "headline_accent": "IT शेयरों ने दिखाया दम",
+ "stats": [
+  {"label": "SENSEX", "value": "84,264.89", "change": "+467.95 (0.56%)", "dir": "up"},
+  {"label": "NIFTY 50", "value": "25,848.10", "change": "+149.20 (0.58%)", "dir": "up"},
+  {"label": "NIFTY IT", "value": "+4.50%", "change": "आज का टॉप सेक्टर", "dir": "up"}
+ ],
+ "points": [
+  "IT शेयरों में ज़ोरदार ख़रीदारी से Market दिन के अंत में ऊपर बंद हुआ",
+  "Realty सबसे ज़्यादा गिरा (−2.45%), जबकि Pharma और Metal शेयर भी चढ़े",
+  "Nifty फिर 25,800 के ऊपर, अब बुधवार के US Fed फ़ैसले पर नज़र"
+ ],
+ "learn": {
+  "term": "Sectoral Index",
+  "meaning": "एक ही सेक्टर की कंपनियों का Index, जैसे Nifty IT। इससे पता चलता है कि पूरा सेक्टर आज चढ़ा या गिरा।"
+ },
+ "source": "स्रोत: Upstox News · 7 Dec 2026, 3:43 PM"
+}
