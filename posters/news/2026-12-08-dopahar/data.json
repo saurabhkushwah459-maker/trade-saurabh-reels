@@ -1,0 +1,22 @@
+{
+ "slot": "afternoon",
+ "date_hi": "8 दिसंबर 2026 · मंगलवार",
+ "kicker": "MID-DAY",
+ "headline": "बाज़ार हरे निशान में",
+ "headline_accent": "Nifty 26,000 के पार",
+ "stats": [
+  {"label": "NIFTY 50", "value": "26,028.65", "change": "+107 (0.41%)", "dir": "up"},
+  {"label": "SENSEX", "value": "84,860.32", "change": "+382 (0.45%)", "dir": "up"},
+  {"label": "INDIA VIX", "value": "14.15", "change": "−5.48% (10:12 AM)", "dir": "down"}
+ ],
+ "points": [
+  "सुबह फ्लैट खुला, फिर Auto, IT और FMCG शेयरों में ख़रीदारी आई",
+  "बुधवार को US Fed का फ़ैसला है, उससे पहले जल्दबाज़ी न करें",
+  "रुपया मज़बूत और कच्चा तेल सस्ता, इससे Market को सहारा मिला"
+ ],
+ "learn": {
+  "term": "India VIX",
+  "meaning": "Market का 'डर मीटर'। VIX गिरे तो मतलब निवेशक कम घबराए हुए हैं और बाज़ार शांत है।"
+ },
+ "source": "स्रोत: DSIJ, HDFC Sky · 8 Dec 2026, 12:10 PM"
+}
