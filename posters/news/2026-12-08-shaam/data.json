@@ -1,0 +1,22 @@
+{
+ "slot": "evening",
+ "date_hi": "8 दिसंबर 2026 · मंगलवार",
+ "kicker": "CLOSING BELL",
+ "headline": "Sensex ने गँवाई बढ़त",
+ "headline_accent": "Fed से पहले सुस्ती",
+ "stats": [
+  {"label": "SENSEX", "value": "84,406.94", "change": "−71.19 (0.08%)", "dir": "down"},
+  {"label": "NIFTY 50", "value": "25,935.35", "change": "+14.15 (0.05%)", "dir": "up"},
+  {"label": "MIDCAP 100", "value": "+0.82%", "change": "छोटे-मझोले शेयर चढ़े", "dir": "up"}
+ ],
+ "points": [
+  "दिन में अच्छी बढ़त थी, पर Bank शेयरों की बिकवाली से वो मिट गई",
+  "बुधवार को US Fed का फ़ैसला है, इसलिए निवेशक संभलकर चल रहे हैं",
+  "Realty शेयर चमके, जबकि BEL, NTPC और Axis Bank गिरे"
+ ],
+ "learn": {
+  "term": "Profit Booking",
+  "meaning": "ऊँचे भाव पर शेयर बेचकर मुनाफ़ा जेब में डालना। इसी वजह से बढ़त वाला दिन भी फ्लैट बंद हो सकता है।"
+ },
+ "source": "स्रोत: Business Standard · 8 Dec 2026, 3:43 PM"
+}
