@@ -1,0 +1,22 @@
+{
+ "slot": "evening",
+ "date_hi": "9 दिसंबर 2026 · बुधवार",
+ "kicker": "CLOSING BELL",
+ "headline": "बाज़ार हल्की बढ़त पर बंद",
+ "headline_accent": "दिन की तेज़ी फिसली",
+ "stats": [
+  {"label": "SENSEX", "value": "84,512.45", "change": "+105.51 (0.13%)", "dir": "up"},
+  {"label": "NIFTY 50", "value": "25,963.35", "change": "+28.00 (0.11%)", "dir": "up"},
+  {"label": "NIFTY IT", "value": "+1.4%", "change": "IT शेयर चमके", "dir": "up"}
+ ],
+ "points": [
+  "दिन में Sensex 0.6% तक चढ़ा था, पर बंद होते-होते ज़्यादातर बढ़त गई",
+  "US Fed के ब्याज दर फ़ैसले से पहले निवेशकों ने हाथ रोककर रखा",
+  "Eternal 6.1% उछलकर रिकॉर्ड हाई पर, Swiggy भी 4.4% चढ़ा"
+ ],
+ "learn": {
+  "term": "Intraday High",
+  "meaning": "दिन के कारोबार में शेयर या इंडेक्स का सबसे ऊँचा भाव। बंद होते-होते भाव इससे नीचे आ सकता है।"
+ },
+ "source": "स्रोत: Reuters (iux24), Business Standard · 9 Dec 2026, 3:53 PM"
+}
