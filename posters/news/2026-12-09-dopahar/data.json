@@ -1,0 +1,22 @@
+{
+ "slot": "afternoon",
+ "date_hi": "9 दिसंबर 2026 · बुधवार",
+ "kicker": "MID-DAY",
+ "headline": "बाज़ार हल्की बढ़त में",
+ "headline_accent": "Fed से पहले सावधानी",
+ "stats": [
+  {"label": "SENSEX", "value": "84,648.05", "change": "+241 (0.29%)", "dir": "up"},
+  {"label": "NIFTY 50", "value": "25,956.95", "change": "+21.6 (0.08%)", "dir": "up"},
+  {"label": "ETERNAL", "value": "₹403.95", "change": "+6.5% (दिन का हाई)", "dir": "up"}
+ ],
+ "points": [
+  "सुबह की तेज़ी ठंडी पड़ी, आज रात Fed के फ़ैसले से पहले लोग सावधान",
+  "Monomark Engineering का शेयर ₹65 के IPO भाव से 18-24% ऊपर लिस्ट हुआ",
+  "Dixon, Amber जैसे Consumer Durables शेयर 4% तक गिरे"
+ ],
+ "learn": {
+  "term": "Listing Gain",
+  "meaning": "IPO में मिले शेयर पहले दिन जितने ऊपर खुलते हैं, वही मुनाफ़ा Listing Gain कहलाता है।"
+ },
+ "source": "स्रोत: Business Standard · 9 Dec 2026, 12:00 PM"
+}
