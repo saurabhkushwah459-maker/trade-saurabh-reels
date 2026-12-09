@@ -1,0 +1,22 @@
+{
+ "slot": "morning",
+ "date_hi": "9 दिसंबर 2026 · बुधवार",
+ "kicker": "PRE-MARKET",
+ "headline": "आज हरे निशान के संकेत",
+ "headline_accent": "US-Asia से अच्छे संकेत",
+ "stats": [
+  {"label": "GIFT NIFTY", "value": "26,064", "change": "+59.5 अंक", "dir": "up"},
+  {"label": "NASDAQ (US)", "value": "+0.84%", "change": "ऊपर", "dir": "up"},
+  {"label": "BRENT CRUDE", "value": "$90.07", "change": "+0.20%", "dir": "up"}
+ ],
+ "points": [
+  "GIFT Nifty 59 अंक ऊपर, यानी Market हल्की तेज़ी से खुल सकता है",
+  "US बाज़ार ऊपर, Korea का KOSPI 2% उछला; पर आज रात Fed का फ़ैसला है",
+  "कच्चा तेल $90 के आसपास, रुपया कल 18 पैसे मज़बूत होकर 92.54 पर"
+ ],
+ "learn": {
+  "term": "Fed (US Federal Reserve)",
+  "meaning": "अमेरिका का RBI। ये ब्याज दर बदलता है तो दुनिया भर के Market पर असर पड़ता है।"
+ },
+ "source": "स्रोत: Kotak Neo · 9 Dec 2026, 8:21 AM"
+}
