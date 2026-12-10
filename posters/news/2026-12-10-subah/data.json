@@ -1,0 +1,22 @@
+{
+ "slot": "morning",
+ "date_hi": "10 दिसंबर 2026 · गुरुवार",
+ "kicker": "PRE-MARKET",
+ "headline": "US Fed ने दरें बढ़ाईं",
+ "headline_accent": "आज सपाट शुरुआत के संकेत",
+ "stats": [
+  {"label": "GIFT NIFTY", "value": "26,004.5", "change": "-2 अंक", "dir": "flat"},
+  {"label": "US FED RATE", "value": "4.00–4.25%", "change": "+0.25%", "dir": "up"},
+  {"label": "BRENT CRUDE", "value": "$89.53", "change": "-0.19%", "dir": "down"}
+ ],
+ "points": [
+  "Fed ने ब्याज दर 0.25% बढ़ाकर 4.00–4.25% की, आगे और बढ़ोतरी के संकेत",
+  "GIFT Nifty लगभग सपाट, यानी Market धीमी शुरुआत कर सकता है",
+  "आज शाम 7 बजे US महँगाई (CPI) का डेटा आएगा, उस पर नज़र रखें"
+ ],
+ "learn": {
+  "term": "Rate Hike",
+  "meaning": "जब सेंट्रल बैंक ब्याज दर बढ़ाता है। लोन महँगे होते हैं और अक्सर शेयर बाज़ार पर दबाव आता है।"
+ },
+ "source": "स्रोत: Chanakya Nipothi, DSIJ · 10 Dec 2026, 6:49 AM"
+}
