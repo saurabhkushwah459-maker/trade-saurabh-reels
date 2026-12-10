@@ -1,0 +1,21 @@
+{
+ "slot": "evening",
+ "date_hi": "10 दिसंबर 2026 · गुरुवार",
+ "kicker": "CLOSING BELL",
+ "headline": "बाज़ार में बड़ी गिरावट",
+ "headline_accent": "Sensex 673 अंक टूटा",
+ "stats": [
+  {"label": "SENSEX", "value": "83,839.77", "change": "-672.68 (0.80%)", "dir": "down"},
+  {"label": "NIFTY 50", "value": "25,719.45", "change": "-243.90 (0.94%)", "dir": "down"}
+ ],
+ "points": [
+  "US Fed की दर बढ़ोतरी के बाद दिनभर बिकवाली, Nifty 0.94% गिरा",
+  "Reliance और फाइनेंस शेयरों ने बाज़ार को सबसे ज़्यादा नीचे खींचा",
+  "Midcap और Smallcap भी करीब 1% टूटे, Media सबसे कमज़ोर सेक्टर"
+ ],
+ "learn": {
+  "term": "Heavyweight शेयर",
+  "meaning": "Index में सबसे ज़्यादा वज़न वाले शेयर, जैसे Reliance। ये गिरें तो पूरा Sensex-Nifty नीचे आ जाता है।"
+ },
+ "source": "स्रोत: Business Standard · 10 Dec 2026, 3:43 PM"
+}
