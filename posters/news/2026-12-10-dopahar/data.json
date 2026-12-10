@@ -1,0 +1,22 @@
+{
+ "slot": "afternoon",
+ "date_hi": "10 दिसंबर 2026 · गुरुवार",
+ "kicker": "MID-DAY",
+ "headline": "IT शेयरों में बिकवाली",
+ "headline_accent": "Nifty 25,900 के नीचे",
+ "stats": [
+  {"label": "SENSEX", "value": "84,351.99", "change": "-160.46 (0.19%)", "dir": "down"},
+  {"label": "NIFTY 50", "value": "25,879.30", "change": "-84.05 (0.32%)", "dir": "down"},
+  {"label": "NIFTY IT", "value": "34,553.40", "change": "-1.68%", "dir": "down"}
+ ],
+ "points": [
+  "HCLTech, Infosys, Wipro 2% से ज़्यादा गिरे, AI डिमांड की चिंता",
+  "26,000 के पास लोगों ने मुनाफ़ा निकाला, Reliance भी 1.4% नीचे",
+  "Adani Power 3.9% और Maruti 1.2% ऊपर, ब्रोकरेज अपग्रेड का असर"
+ ],
+ "learn": {
+  "term": "Profit Booking",
+  "meaning": "जब शेयर ऊपर जाने पर लोग बेचकर अपना मुनाफ़ा घर ले जाते हैं, तो भाव थोड़ा नीचे आ जाता है।"
+ },
+ "source": "स्रोत: Univest · 10 Dec 2026, 10:54 AM"
+}
