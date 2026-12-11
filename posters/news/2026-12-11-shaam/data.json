@@ -1,0 +1,21 @@
+{
+ "slot": "evening",
+ "date_hi": "11 दिसंबर 2026 · शुक्रवार",
+ "kicker": "CLOSING BELL",
+ "headline": "बाज़ार की ज़बरदस्त वापसी",
+ "headline_accent": "Sensex 765 अंक चढ़ा",
+ "stats": [
+  {"label": "SENSEX", "value": "84,605.19", "change": "+765.42 (0.91%)", "dir": "up"},
+  {"label": "NIFTY 50", "value": "25,921.80", "change": "+202.35 (0.79%)", "dir": "up"}
+ ],
+ "points": [
+  "सुबह गिरकर खुला बाज़ार, पर Auto और Bank शेयरों ने ऊपर खींच लिया",
+  "Tata Motors PV, Axis Bank और IndiGo सबसे ज़्यादा चढ़े",
+  "IT और Metal शेयर कमज़ोर रहे, Smallcap भी हल्का गिरा"
+ ],
+ "learn": {
+  "term": "Recovery",
+  "meaning": "जब गिरा हुआ बाज़ार या शेयर नुकसान भरकर वापस ऊपर आ जाए। आज सुबह की गिरावट शाम तक बढ़त में बदल गई।"
+ },
+ "source": "स्रोत: Business Standard · 11 Dec 2026, 3:43 PM"
+}
