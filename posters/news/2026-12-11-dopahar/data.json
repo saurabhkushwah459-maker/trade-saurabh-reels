@@ -1,0 +1,31 @@
+{
+ "slot": "afternoon",
+ "date_hi": "11 दिसंबर 2026 · शुक्रवार",
+ "kicker": "MID-DAY",
+ "headline": "गिरावट के बाद वापसी",
+ "headline_accent": "Nifty फिर 25,690 पर",
+ "stats": [
+  {
+   "label": "SENSEX",
+   "value": "83,752.44",
+   "change": "-87.33 (0.1%)",
+   "dir": "down"
+  },
+  {
+   "label": "NIFTY 50",
+   "value": "25,690.45",
+   "change": "-29 (0.11%)",
+   "dir": "down"
+  }
+ ],
+ "points": [
+  "सुबह Sensex 397 अंक टूटा था, दोपहर तक ज़्यादातर नुकसान वापस आया",
+  "IT और Metal शेयरों पर दबाव, Pharma शेयरों में ख़रीदारी",
+  "छोटे शेयर (Smallcap) 1% गिरे, यानी असली मार छोटे शेयरों पर"
+ ],
+ "learn": {
+  "term": "Buy on Dip",
+  "meaning": "जब बाज़ार गिरता है और लोग सस्ते में ख़रीदारी करते हैं, तो भाव फिर ऊपर आने लगते हैं।"
+ },
+ "source": "स्रोत: Business Standard, Punjab Kesari · 11 Dec 2026, 12:00 PM"
+}
