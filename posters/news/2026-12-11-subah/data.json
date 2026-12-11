@@ -1,0 +1,22 @@
+{
+ "slot": "morning",
+ "date_hi": "11 दिसंबर 2026 · शुक्रवार",
+ "kicker": "PRE-MARKET",
+ "headline": "US बाज़ार 3% टूटे",
+ "headline_accent": "आज कमज़ोर शुरुआत के संकेत",
+ "stats": [
+  {"label": "GIFT NIFTY", "value": "25,650", "change": "-69 अंक", "dir": "down"},
+  {"label": "DOW JONES", "value": "49,148.59", "change": "-3.13%", "dir": "down"},
+  {"label": "S&P 500", "value": "7,046.57", "change": "-2.91%", "dir": "down"}
+ ],
+ "points": [
+  "US में महँगाई 3.7% पर अटकी, ब्याज दरें ऊँची रहने के डर से वहाँ बाज़ार गिरे",
+  "GIFT Nifty नीचे है, यानी आज Nifty गिरावट के साथ खुल सकता है",
+  "SAIL का OFS आज retail के लिए खुला, floor price ₹148"
+ ],
+ "learn": {
+  "term": "Gap-Down Opening",
+  "meaning": "जब Market या शेयर पिछले दिन के close से काफ़ी नीचे खुलता है। अक्सर रात की बुरी ख़बरों की वजह से होता है।"
+ },
+ "source": "स्रोत: DSIJ, Upstox · 11 Dec 2026, 7:40 AM"
+}
