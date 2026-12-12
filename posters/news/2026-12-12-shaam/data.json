@@ -1,0 +1,22 @@
+{
+ "slot": "evening",
+ "date_hi": "12 दिसंबर 2026 · शनिवार",
+ "kicker": "IPO WEEK",
+ "headline": "अगले हफ़्ते IPO की बारिश",
+ "headline_accent": "9 IPO खुलेंगे, 16 लिस्टिंग",
+ "stats": [
+  {"label": "SVATANTRA IPO", "value": "₹2,116 करोड़", "change": "16–18 दिसंबर", "dir": "flat"},
+  {"label": "प्राइस बैंड", "value": "₹104–110", "change": "136 शेयर का लॉट", "dir": "flat"},
+  {"label": "लिस्टिंग", "value": "16", "change": "Milestone, InCred भी", "dir": "up"}
+ ],
+ "points": [
+  "4 बड़े (mainboard) और 4 SME IPO अगले हफ़्ते पैसा लगाने को खुलेंगे",
+  "सबसे बड़ा Svatantra Microfin, छोटे कारोबारियों को लोन देने वाली NBFC",
+  "पैसा लगाने से पहले कंपनी का काम और कमाई ज़रूर पढ़ें"
+ ],
+ "learn": {
+  "term": "Price Band",
+  "meaning": "IPO में शेयर की सबसे कम और सबसे ज़्यादा कीमत की रेंज। आप इसी रेंज के अंदर बोली लगाते हैं।"
+ },
+ "source": "स्रोत: Upstox News · 11 Dec 2026, 3:25 PM"
+}
