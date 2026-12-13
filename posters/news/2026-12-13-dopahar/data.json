@@ -1,0 +1,22 @@
+{
+ "slot": "afternoon",
+ "date_hi": "13 दिसंबर 2026 · रविवार",
+ "kicker": "IPO WATCH",
+ "headline": "अगले हफ़्ते 8 नए IPO",
+ "headline_accent": "₹4,258 करोड़ जुटाएंगे",
+ "stats": [
+  {"label": "मेनबोर्ड IPO", "value": "4", "change": "₹4,072.93 करोड़", "dir": "flat"},
+  {"label": "SME IPO", "value": "4", "change": "₹185.64 करोड़", "dir": "flat"},
+  {"label": "सबसे बड़ा", "value": "₹2,116 करोड़", "change": "Svatantra Microfin", "dir": "flat"}
+ ],
+ "points": [
+  "Svatantra Microfin का IPO 16-18 दिसंबर, प्राइस बैंड ₹104-110",
+  "Sillverton (₹425 करोड़) भी 16 को खुलेगा, APPL Containers 17 को",
+  "Anjali Labtech 18 को खुलेगा, पर इसका प्राइस बैंड अभी नहीं आया"
+ ],
+ "learn": {
+  "term": "प्राइस बैंड",
+  "meaning": "वो रेंज जिसके अंदर आप IPO के शेयर की बोली लगाते हो। ज़्यादातर लोग ऊपर वाले भाव पर अप्लाई करते हैं।"
+ },
+ "source": "स्रोत: HDFC Sky · 12 Dec 2026, 9:54 AM"
+}
