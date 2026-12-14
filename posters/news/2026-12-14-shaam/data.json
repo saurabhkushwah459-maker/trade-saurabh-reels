@@ -1,0 +1,22 @@
+{
+ "slot": "evening",
+ "date_hi": "14 दिसंबर 2026 · सोमवार",
+ "kicker": "CLOSING BELL",
+ "headline": "बाज़ार का मिला-जुला अंत",
+ "headline_accent": "Sensex 232 अंक नीचे",
+ "stats": [
+  {"label": "SENSEX", "value": "84,373.24", "change": "-231.95 (-0.27%)", "dir": "down"},
+  {"label": "NIFTY 50", "value": "25,931.50", "change": "+9.70 (+0.04%)", "dir": "up"},
+  {"label": "SUN PHARMA", "value": "₹1,991", "change": "+3.32%", "dir": "up"}
+ ],
+ "points": [
+  "Sensex लाल में बंद, पर Nifty लगभग सपाट रहा — दिन भर उतार-चढ़ाव",
+  "आज शाम महंगाई (CPI) के आंकड़े आने हैं, इसलिए निवेशक सावधान रहे",
+  "Sun Pharma 3.3% चढ़कर ₹1,991 पर बंद हुआ"
+ ],
+ "learn": {
+  "term": "सपाट बाज़ार (Flat)",
+  "meaning": "जब इंडेक्स दिन भर ऊपर-नीचे होकर लगभग वहीं बंद हो जहाँ कल बंद हुआ था।"
+ },
+ "source": "स्रोत: Yahoo Finance (NSE/BSE डेटा) · 14 Dec 2026, 3:41 PM"
+}
