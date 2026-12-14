@@ -1,0 +1,22 @@
+{
+ "slot": "morning",
+ "date_hi": "14 दिसंबर 2026 · सोमवार",
+ "kicker": "PRE-MARKET",
+ "headline": "आज हरी शुरुआत के संकेत",
+ "headline_accent": "GIFT Nifty 76 अंक ऊपर",
+ "stats": [
+  {"label": "GIFT NIFTY", "value": "26,076.50", "change": "+0.29% (7:32 AM)", "dir": "up"},
+  {"label": "NASDAQ", "value": "23,587.96", "change": "+1.09%", "dir": "up"},
+  {"label": "BRENT CRUDE", "value": "$84.77", "change": "अगस्त के बाद सबसे कम", "dir": "down"}
+ ],
+ "points": [
+  "GIFT Nifty ऊपर है, यानी Nifty आज हल्की तेज़ी से खुल सकता है",
+  "कच्चा तेल सस्ता हुआ — भारत के लिए अच्छी ख़बर, खर्च घटता है",
+  "शुक्रवार को FII ने ₹444 करोड़ बेचे, DII ने ₹1,272 करोड़ ख़रीदे"
+ ],
+ "learn": {
+  "term": "GIFT Nifty",
+  "meaning": "भारत के बाज़ार खुलने से पहले ही चलने वाला Nifty का सौदा। इससे अंदाज़ा मिलता है कि आज बाज़ार ऊपर खुलेगा या नीचे।"
+ },
+ "source": "स्रोत: Kotak Neo · 14 Dec 2026, 8:08 AM"
+}
