@@ -1,0 +1,22 @@
+{
+ "slot": "afternoon",
+ "date_hi": "15 दिसंबर 2026 · मंगलवार",
+ "kicker": "MID-DAY",
+ "headline": "ट्रेड डील की तेज़ी गायब",
+ "headline_accent": "Sensex 249 अंक नीचे",
+ "stats": [
+  {"label": "SENSEX", "value": "84,353", "change": "-249 (-0.29%)", "dir": "down"},
+  {"label": "NIFTY 50", "value": "25,877", "change": "-55 (-0.21%)", "dir": "down"},
+  {"label": "OYO IPO", "value": "1.15x", "change": "आखिरी दिन भरा", "dir": "flat"}
+ ],
+ "points": [
+  "बाज़ार डील की खुशी में ऊपर खुला, फिर मुनाफ़ावसूली से फिसला",
+  "डील की उम्मीद पहले से थी, इसलिए ट्रेडर्स ने 'sell on news' किया",
+  "Auto और Bank शेयर मज़बूत, Metal और Realty सबसे कमज़ोर"
+ ],
+ "learn": {
+  "term": "मुनाफ़ावसूली (Profit Booking)",
+  "meaning": "शेयर ऊपर जाने पर उसे बेचकर कमाई जेब में डालना। ज़्यादा लोग ऐसा करें तो भाव नीचे आता है।"
+ },
+ "source": "स्रोत: Business Standard, Univest · 15 Dec 2026, 12:00 PM"
+}
