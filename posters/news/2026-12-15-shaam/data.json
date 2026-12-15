@@ -1,0 +1,22 @@
+{
+ "slot": "evening",
+ "date_hi": "15 दिसंबर 2026 · मंगलवार",
+ "kicker": "CLOSING BELL",
+ "headline": "उतार-चढ़ाव भरा दिन",
+ "headline_accent": "Sensex 143 अंक नीचे बंद",
+ "stats": [
+  {"label": "SENSEX", "value": "-143 अंक", "change": "गिरकर बंद", "dir": "down"},
+  {"label": "NIFTY 50", "value": "25,901", "change": "हल्का नीचे बंद", "dir": "down"},
+  {"label": "NIFTY PHARMA", "value": "+1.2%", "change": "दवा शेयर चमके", "dir": "up"}
+ ],
+ "points": [
+  "दिन भर ऊपर-नीचे होने के बाद Sensex 143 अंक गिरकर बंद हुआ",
+  "Pharma शेयरों में ख़रीदारी रही, Nifty Pharma 1.2% चढ़ा",
+  "Tech Mahindra, Titan और Tata Consumer टॉप गेनर रहे"
+ ],
+ "learn": {
+  "term": "वोलैटिलिटी (Volatility)",
+  "meaning": "कम समय में शेयर या इंडेक्स का तेज़ी से ऊपर-नीचे होना। ज़्यादा वोलैटिलिटी मतलब ज़्यादा रिस्क।"
+ },
+ "source": "स्रोत: Business Standard · 15 Dec 2026, 3:41 PM"
+}
