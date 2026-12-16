@@ -1,0 +1,19 @@
+{
+ "slot": "morning",
+ "date_hi": "16 दिसंबर 2026 · बुधवार",
+ "kicker": "PRE-MARKET",
+ "headline": "आज India-EU डील साइन",
+ "headline_accent": "GIFT Nifty 45 अंक नीचे",
+ "stats": [
+  {"label": "GIFT Nifty", "value": "25,855.50", "change": "45.10 अंक", "dir": "down"},
+  {"label": "Dow Jones", "value": "47,713.51", "change": "1.62%", "dir": "down"},
+  {"label": "Brent क्रूड", "value": "$83.53", "change": "0.22%", "dir": "up"}
+ ],
+ "points": [
+  "US और एशिया के बाज़ार गिरे, आज शुरुआत कमज़ोर हो सकती है",
+  "भारत-EU ट्रेड डील आज साइन होगी, एक्सपोर्ट वाले सेक्टर फोकस में",
+  "कल FII ने ₹1,068 करोड़ के शेयर खरीदे, DII ने बेचे"
+ ],
+ "learn": {"term": "FTA (फ्री ट्रेड एग्रीमेंट)", "meaning": "दो देशों का समझौता, जिसमें एक-दूसरे के सामान पर टैक्स (ड्यूटी) कम या ख़त्म हो जाता है"},
+ "source": "स्रोत: DSIJ, Upstox · 16 Dec 2026, 7:40 AM"
+}
