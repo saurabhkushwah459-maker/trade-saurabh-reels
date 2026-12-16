@@ -1,0 +1,19 @@
+{
+ "slot": "afternoon",
+ "date_hi": "16 दिसंबर 2026 · बुधवार",
+ "kicker": "MARKET FALL",
+ "headline": "IT शेयरों में बिकवाली",
+ "headline_accent": "Sensex 551 अंक टूटा",
+ "stats": [
+  {"label": "Sensex", "value": "83,908.04", "change": "0.65%", "dir": "down"},
+  {"label": "Nifty 50", "value": "25,767.45", "change": "0.51%", "dir": "down"},
+  {"label": "BSE IT", "value": "39,501.75", "change": "2.35%", "dir": "down"}
+ ],
+ "points": [
+  "US में टेक शेयर गिरे, उसका असर Infosys-TCS जैसे IT शेयरों पर",
+  "India-US डील की टैरिफ शर्तें अभी साफ़ नहीं, निवेशक रुके हुए",
+  "बैंक शेयर भी लाल, Bank Nifty करीब 0.9% नीचे"
+ ],
+ "learn": {"term": "सेक्टर इंडेक्स", "meaning": "एक ही सेक्टर (जैसे IT या बैंक) की कंपनियों का इंडेक्स, जो बताता है वो पूरा सेक्टर ऊपर है या नीचे"},
+ "source": "स्रोत: NewsDrum · 16 Dec 2026, 10:02 AM"
+}
