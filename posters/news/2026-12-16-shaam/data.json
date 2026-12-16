@@ -1,0 +1,19 @@
+{
+ "slot": "evening",
+ "date_hi": "16 दिसंबर 2026 · बुधवार",
+ "kicker": "CLOSING BELL",
+ "headline": "बाज़ार लाल निशान पर बंद",
+ "headline_accent": "Sensex 932 अंक गिरा",
+ "stats": [
+  {"label": "SENSEX", "value": "83,528.36", "change": "931.55 (1.10%)", "dir": "down"},
+  {"label": "NIFTY 50", "value": "25,666.70", "change": "233.90 (0.90%)", "dir": "down"},
+  {"label": "NIFTY PSU BANK", "value": "9,231.45", "change": "3.75%", "dir": "down"}
+ ],
+ "points": [
+  "IT और सरकारी बैंक शेयर सबसे ज़्यादा टूटे, HCL Tech 4.37% नीचे",
+  "US में ब्याज दरें और बढ़ने का डर, विदेशी बाज़ार भी कमज़ोर रहे",
+  "Tata Steel, JSW Steel जैसे मेटल शेयर हरे निशान में बंद हुए"
+ ],
+ "learn": {"term": "PSU बैंक", "meaning": "वो बैंक जिनमें सरकार की बड़ी हिस्सेदारी है, जैसे SBI। आज SBI करीब 4% गिरा।"},
+ "source": "स्रोत: Yahoo Finance (NSE/BSE डेटा), HDFC Sky · 16 Dec 2026, 3:41 PM"
+}
