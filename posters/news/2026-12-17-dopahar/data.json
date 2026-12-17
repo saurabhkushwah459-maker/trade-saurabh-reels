@@ -1,0 +1,19 @@
+{
+ "slot": "afternoon",
+ "date_hi": "17 दिसंबर 2026 · गुरुवार",
+ "kicker": "OIL SHOCK",
+ "headline": "तेल महंगा, बाज़ार लाल",
+ "headline_accent": "Nifty 25,600 के नीचे",
+ "stats": [
+  {"label": "Nifty 50 (9:25 AM)", "value": "25,560.65", "change": "0.41%", "dir": "down"},
+  {"label": "Sensex (9:26 AM)", "value": "83,157.50", "change": "0.45%", "dir": "down"},
+  {"label": "Brent क्रूड", "value": "$87.96", "change": "2.07%", "dir": "up"}
+ ],
+ "points": [
+  "कच्चा तेल 2% चढ़ा, भारत अपना करीब 85% तेल बाहर से मंगाता है",
+  "विदेशी पैसा AI शेयरों के लिए Taiwan-Japan जैसे बाज़ारों में जा रहा",
+  "Infosys 2.16% और IndiGo 2.54% गिरे, Nifty IT भी 1.30% नीचे"
+ ],
+ "learn": {"term": "फ़ंड रोटेशन", "meaning": "जब बड़े निवेशक एक बाज़ार या सेक्टर से पैसा निकालकर दूसरे में लगाते हैं"},
+ "source": "स्रोत: HDFC Sky · 17 Dec 2026, 10:17 AM"
+}
