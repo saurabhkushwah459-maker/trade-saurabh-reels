@@ -1,0 +1,19 @@
+{
+ "slot": "morning",
+ "date_hi": "17 दिसंबर 2026 · गुरुवार",
+ "kicker": "PRE-MARKET",
+ "headline": "Carlsberg IPO आज खुला",
+ "headline_accent": "GIFT Nifty सपाट",
+ "stats": [
+  {"label": "GIFT Nifty", "value": "25,674.50", "change": "7.80 अंक (0.03%)", "dir": "up"},
+  {"label": "Nasdaq", "value": "23,448.50", "change": "1.48%", "dir": "up"},
+  {"label": "Brent क्रूड", "value": "$86.85", "change": "0.39%", "dir": "up"}
+ ],
+ "points": [
+  "US में टेक शेयर चढ़े, पर आज भारत में शुरुआत सपाट रह सकती है",
+  "Carlsberg India IPO 17 से 21 दिसंबर तक, प्राइस बैंड ₹404-425",
+  "कल FII ने ₹1,984 करोड़ के शेयर खरीदे, DII ने बेचे"
+ ],
+ "learn": {"term": "OFS (ऑफ़र फ़ॉर सेल)", "meaning": "जब कंपनी के पुराने मालिक अपने शेयर बेचते हैं। पैसा कंपनी को नहीं, बेचने वाले को मिलता है"},
+ "source": "स्रोत: DSIJ · 17 Dec 2026, 7:40 AM"
+}
