@@ -1,0 +1,19 @@
+{
+ "slot": "evening",
+ "date_hi": "17 दिसंबर 2026 · गुरुवार",
+ "kicker": "CLOSING BELL",
+ "headline": "गिरकर संभला बाज़ार",
+ "headline_accent": "Smallcap 0.96% चढ़ा",
+ "stats": [
+  {"label": "SENSEX", "value": "83,586.55", "change": "49 अंक (0.06%)", "dir": "up"},
+  {"label": "NIFTY 50", "value": "25,663", "change": "लगभग सपाट", "dir": "flat"},
+  {"label": "SMALLCAP 100", "value": "+0.96%", "change": "Midcap 100 +0.4%", "dir": "up"}
+ ],
+ "points": [
+  "सुबह तेल के डर से Sensex 500+ अंक गिरा, फिर नीचे से रिकवरी आई",
+  "छोटे-मझोले शेयर बड़ों से आगे रहे, IT शेयर सबसे कमज़ोर",
+  "दिन के अंत में Sensex सिर्फ़ 49 अंक ऊपर, यानी लगभग सपाट बंद"
+ ],
+ "learn": {"term": "स्मॉलकैप", "meaning": "छोटी कंपनियों के शेयर। इनमें तेज़ी और गिरावट दोनों बड़ी होती हैं।"},
+ "source": "स्रोत: Business Standard · 17 Dec 2026, 3:45 PM"
+}
