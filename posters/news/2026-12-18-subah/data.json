@@ -1,0 +1,37 @@
+{
+ "slot": "morning",
+ "date_hi": "18 दिसंबर 2026 · शुक्रवार",
+ "kicker": "PRE-MARKET",
+ "headline": "US बाज़ार में ज़ोरदार तेज़ी",
+ "headline_accent": "आज पॉज़िटिव शुरुआत?",
+ "stats": [
+  {
+   "label": "GIFT Nifty",
+   "value": "25,754",
+   "change": "66.50 अंक (0.26%)",
+   "dir": "up"
+  },
+  {
+   "label": "Nifty (कल बंद)",
+   "value": "25,660.25",
+   "change": "0.03%",
+   "dir": "down"
+  },
+  {
+   "label": "S&P 500 (US)",
+   "value": "7,196.60",
+   "change": "3.19%",
+   "dir": "up"
+  }
+ ],
+ "points": [
+  "GIFT Nifty ऊपर है, यानी Nifty आज हरे निशान में खुल सकता है",
+  "कल रात US में S&P 500 3.19% और Dow 2.21% चढ़े",
+  "आज RBI MPC की मीटिंग के मिनट्स आएंगे, उन पर भी नज़र रखें"
+ ],
+ "learn": {
+  "term": "Gap-up ओपनिंग",
+  "meaning": "जब शेयर या Nifty कल के बंद भाव से ऊपर ही खुले। अक्सर रात की अच्छी ग्लोबल ख़बरों से होता है"
+ },
+ "source": "स्रोत: Kotak Neo, DSIJ · 18 Dec 2026, 8:12 AM"
+}
