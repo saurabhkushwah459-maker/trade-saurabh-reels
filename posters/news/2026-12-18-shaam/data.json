@@ -1,0 +1,19 @@
+{
+ "slot": "evening",
+ "date_hi": "18 दिसंबर 2026 · शुक्रवार",
+ "kicker": "CLOSING BELL",
+ "headline": "उतार-चढ़ाव के बाद बढ़त",
+ "headline_accent": "PSU बैंक सबसे आगे",
+ "stats": [
+  {"label": "SENSEX", "value": "83,654.40", "change": "67.85 अंक (0.08%)", "dir": "up"},
+  {"label": "NIFTY 50", "value": "25,728.55", "change": "68.30 अंक (0.27%)", "dir": "up"},
+  {"label": "SMALLCAP 100", "value": "+0.83%", "change": "Midcap 100 +0.57%", "dir": "up"}
+ ],
+ "points": [
+  "दिनभर उतार-चढ़ाव रहा, आख़िर में Nifty 68 अंक ऊपर बंद हुआ",
+  "PSU बैंक, फ़ार्मा और IT शेयरों ने बाज़ार को सहारा दिया",
+  "Nifty में BSE, Sun Pharma और Cipla सबसे ज़्यादा चढ़े, Realty सबसे कमज़ोर"
+ ],
+ "learn": {"term": "सेक्टोरल इंडेक्स", "meaning": "एक ही तरह की कंपनियों का इंडेक्स, जैसे PSU बैंक या फ़ार्मा। इससे पता चलता है कि आज कौन-सा सेक्टर चला।"},
+ "source": "स्रोत: Business Standard · 18 Dec 2026, 3:48 PM"
+}
