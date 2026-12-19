@@ -1,0 +1,19 @@
+{
+ "slot": "afternoon",
+ "date_hi": "19 दिसंबर 2026 · शनिवार",
+ "kicker": "WEEKLY WRAP",
+ "headline": "हफ़्ते भर में बाज़ार फिसला",
+ "headline_accent": "IT टूटा, फार्मा चमका",
+ "stats": [
+  {"label": "Nifty IT", "value": "-4.4%", "change": "हफ़्ते में", "dir": "down"},
+  {"label": "Nifty Pharma", "value": "+4.9%", "change": "हफ़्ते में", "dir": "up"},
+  {"label": "Infosys", "value": "-8.7%", "change": "हफ़्ते में", "dir": "down"}
+ ],
+ "points": [
+  "महंगे कच्चे तेल और IT बिकवाली से Nifty-Sensex करीब 1% गिरे",
+  "AI के डर से Infosys, TCS जैसे IT शेयर टूटे, दवा शेयर चढ़े",
+  "विदेशी निवेशकों (FII) की ख़रीदारी इस हफ़्ते धीमी पड़ी"
+ ],
+ "learn": {"term": "Sectoral Index", "meaning": "एक ही तरह की कंपनियों का इंडेक्स, जैसे Nifty IT में सिर्फ़ IT कंपनियाँ। इससे पता चलता है कौन सा सेक्टर चल रहा है।"},
+ "source": "स्रोत: Upstox · 19 Dec 2026, 10:31 AM"
+}
