@@ -1,0 +1,19 @@
+{
+  "slot": "morning",
+  "date_hi": "21 दिसंबर 2026 · सोमवार",
+  "kicker": "PRE-MARKET",
+  "headline": "आज तेज़ शुरुआत के संकेत",
+  "headline_accent": "GIFT Nifty 86 अंक ऊपर",
+  "stats": [
+    {"label": "GIFT Nifty (7:01 AM)", "value": "25,815", "change": "0.34% ऊपर", "dir": "up"},
+    {"label": "Nasdaq (शुक्रवार)", "value": "24,888", "change": "1.92%", "dir": "up"},
+    {"label": "Nikkei (आज सुबह)", "value": "60,982", "change": "0.83%", "dir": "up"}
+  ],
+  "points": [
+    "Nifty शुक्रवार को 25,728 पर बंद था, आज ऊपर खुल सकता है",
+    "अमेरिका और एशिया के बाज़ार हरे हैं, पर कच्चा तेल अभी महँगा है",
+    "ये सिर्फ़ संकेत है, असली दिशा 9:15 के बाद ही पता चलेगी"
+  ],
+  "learn": {"term": "GIFT Nifty", "meaning": "गुजरात की GIFT City में चलने वाला Nifty का फ्यूचर। इससे अंदाज़ा लगता है कि बाज़ार कैसा खुलेगा।"},
+  "source": "स्रोत: DSIJ · 21 Dec 2026, 7:49 AM"
+}
