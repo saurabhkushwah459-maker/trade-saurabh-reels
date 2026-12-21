@@ -1,0 +1,19 @@
+{
+  "slot": "afternoon",
+  "date_hi": "21 दिसंबर 2026 · सोमवार",
+  "kicker": "MID-DAY",
+  "headline": "Sensex 412 अंक नीचे",
+  "headline_accent": "सरकारी बैंक भी फिसले",
+  "stats": [
+    {"label": "Sensex (12 PM)", "value": "83,242", "change": "0.49% नीचे", "dir": "down"},
+    {"label": "Nifty (12 PM)", "value": "25,579", "change": "0.58% नीचे", "dir": "down"},
+    {"label": "Adani Ent. (11:57 AM)", "value": "₹2,269", "change": "4.88% नीचे", "dir": "down"}
+  ],
+  "points": [
+    "कच्चा तेल $90 के पार है, ये बिकवाली की एक बड़ी वजह है",
+    "Nifty Bank में PNB और Bank of Baroda सबसे ज़्यादा गिरने वालों में",
+    "एक दिन की गिरावट देखकर घबराहट में फ़ैसला मत लो"
+  ],
+  "learn": {"term": "बिकवाली", "meaning": "जब ख़रीदने वालों से ज़्यादा लोग शेयर बेचने लगें। इससे शेयर का दाम नीचे आता है।"},
+  "source": "स्रोत: Business Standard, Angel One, Univest · 21 Dec 2026, 12:00 PM"
+}
