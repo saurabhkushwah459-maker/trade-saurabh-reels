@@ -1,0 +1,19 @@
+{
+ "slot": "evening",
+ "date_hi": "23 दिसंबर 2026 · बुधवार",
+ "kicker": "CLOSING BELL",
+ "headline": "Sensex 134 अंक चढ़कर बंद",
+ "headline_accent": "2 दिन की गिरावट थमी",
+ "stats": [
+  {"label": "SENSEX", "value": "82,965.33", "change": "134 अंक (0.16%)", "dir": "up"},
+  {"label": "NIFTY 50", "value": "25,526", "change": "61 अंक (0.24%)", "dir": "up"},
+  {"label": "NIFTY IT", "value": "1.5%", "change": "आज सबसे ज़्यादा गिरा", "dir": "down"}
+ ],
+ "points": [
+  "दिन में Sensex 480+ अंक गिरा था, फिर संभलकर हरे निशान में बंद",
+  "IT शेयर टूटे (Tech Mahindra सबसे नीचे), फार्मा-बैंक शेयरों ने संभाला",
+  "छोटे शेयरों में 1% तेज़ी, Eternal और Cipla टॉप गेनर रहे"
+ ],
+ "learn": {"term": "Smallcap इंडेक्स", "meaning": "छोटी कंपनियों के शेयरों का इंडेक्स। आज ये 1% चढ़ा, यानी छोटे शेयरों में ख़रीदारी ज़्यादा रही।"},
+ "source": "स्रोत: ChiniMandi, Business Standard · 23 Dec 2026, 3:46 PM"
+}
