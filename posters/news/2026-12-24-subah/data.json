@@ -1,0 +1,19 @@
+{
+  "slot": "morning",
+  "date_hi": "24 दिसंबर 2026 · गुरुवार",
+  "kicker": "PRE-MARKET",
+  "headline": "आज हल्की कमज़ोर शुरुआत?",
+  "headline_accent": "पर US-Asia बाज़ार हरे",
+  "stats": [
+    {"label": "GIFT Nifty (8:11 AM)", "value": "25,463", "change": "30 अंक नीचे", "dir": "down"},
+    {"label": "Nasdaq (कल रात)", "value": "+1.14%", "change": "तेज़ी से बंद", "dir": "up"},
+    {"label": "Brent तेल", "value": "$88.31", "change": "मामूली 0.02% ऊपर", "dir": "flat"}
+  ],
+  "points": [
+    "GIFT Nifty 30 अंक नीचे, Nifty की शुरुआत थोड़ी सुस्त रह सकती है",
+    "US-China ट्रेड समझौता आगे बढ़ा, रात US और सुबह Asia बाज़ार चढ़े",
+    "ध्यान दें: कल 25 दिसंबर को क्रिसमस पर NSE-BSE बंद रहेंगे"
+  ],
+  "learn": {"term": "GIFT Nifty", "meaning": "GIFT City (गुजरात) में ट्रेड होने वाला Nifty का सौदा। ये 9:15 से पहले ही इशारा देता है कि बाज़ार कैसे खुल सकता है।"},
+  "source": "स्रोत: Business Standard · 24 Dec 2026, 8:42 AM"
+}
