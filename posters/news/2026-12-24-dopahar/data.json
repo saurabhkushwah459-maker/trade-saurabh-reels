@@ -1,0 +1,19 @@
+{
+  "slot": "afternoon",
+  "date_hi": "24 दिसंबर 2026 · गुरुवार",
+  "kicker": "MID-DAY",
+  "headline": "दोपहर में Sensex 666 टूटा",
+  "headline_accent": "Nifty 25,300 के पास",
+  "stats": [
+    {"label": "Sensex (12 PM)", "value": "82,299", "change": "666 अंक (0.8%)", "dir": "down"},
+    {"label": "Nifty 50 (12 PM)", "value": "25,313", "change": "213 अंक (0.84%)", "dir": "down"},
+    {"label": "United Spirits", "value": "₹1,267", "change": "8% तक गिरा", "dir": "down"}
+  ],
+  "points": [
+    "दोपहर 12 बजे Sensex 0.8% और Nifty 0.84% नीचे, बाज़ार दबाव में",
+    "Airtel, HUL, UltraTech सबसे ज़्यादा गिरे; FMCG सेक्टर सबसे कमज़ोर",
+    "कल क्रिसमस पर NSE-BSE बंद, छुट्टी से पहले जल्दबाज़ी में सौदा न करें"
+  ],
+  "learn": {"term": "इंडेक्स (Index)", "meaning": "Sensex-Nifty बड़ी कंपनियों के शेयरों का स्कोरबोर्ड है। ये गिरा मतलब ज़्यादातर बड़े शेयर नीचे चल रहे हैं।"},
+  "source": "स्रोत: Business Standard · 24 Dec 2026, 12:00 PM"
+}
