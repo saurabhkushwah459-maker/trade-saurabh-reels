@@ -1,0 +1,19 @@
+{
+ "slot": "evening",
+ "date_hi": "24 दिसंबर 2026 · गुरुवार",
+ "kicker": "CLOSING BELL",
+ "headline": "Sensex 687 अंक टूटकर बंद",
+ "headline_accent": "Nifty 25,300 से नीचे",
+ "stats": [
+  {"label": "SENSEX", "value": "82,278.31", "change": "687 अंक (0.83%)", "dir": "down"},
+  {"label": "NIFTY 50", "value": "25,280.40", "change": "245.6 अंक (0.96%)", "dir": "down"},
+  {"label": "Tech Mahindra", "value": "₹890.70", "change": "3.6% गिरा", "dir": "down"}
+ ],
+ "points": [
+  "US में महंगाई बढ़ी, ब्याज दर बढ़ने के डर से FII सतर्क, बिकवाली हुई",
+  "IT और FMCG शेयर सबसे ज़्यादा टूटे; Tech Mahindra 3.6%, HUL 2.9% नीचे",
+  "कल क्रिसमस पर बाज़ार बंद, अब सोमवार 28 दिसंबर को खुलेगा"
+ ],
+ "learn": {"term": "FII", "meaning": "विदेशी बड़े निवेशक जो हमारे शेयर बाज़ार में पैसा लगाते हैं। ये बेचते हैं तो अक्सर बाज़ार नीचे आता है।"},
+ "source": "स्रोत: Yahoo Finance (NSE/BSE), NationPress · 24 Dec 2026, 3:41 PM"
+}
