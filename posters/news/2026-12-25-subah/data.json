@@ -1,0 +1,19 @@
+{
+  "slot": "morning",
+  "date_hi": "25 दिसंबर 2026 · शुक्रवार",
+  "kicker": "MARKET HOLIDAY",
+  "headline": "आज शेयर बाज़ार बंद",
+  "headline_accent": "अब सोमवार को खुलेगा",
+  "stats": [
+    {"label": "Dow Jones (24 Dec)", "value": "50,539.15", "change": "0.86% ऊपर", "dir": "up"},
+    {"label": "S&P 500 (24 Dec)", "value": "7,430.93", "change": "0.71% ऊपर", "dir": "up"},
+    {"label": "Nasdaq (24 Dec)", "value": "25,187.15", "change": "0.63% ऊपर", "dir": "up"}
+  ],
+  "points": [
+    "क्रिसमस पर NSE, BSE, MCX बंद, अगली ट्रेडिंग सोमवार 28 दिसंबर को",
+    "छुट्टी से पहले कल रात US बाज़ार हरे निशान में बंद हुए",
+    "3 दिन की छुट्टी है, आराम से अपने शेयर और प्लान देख लें"
+  ],
+  "learn": {"term": "Market Holiday", "meaning": "वो दिन जब एक्सचेंज पर कोई खरीद-बिक्री नहीं होती। इस दिन ऑर्डर लगाने पर भी सौदा नहीं होता।"},
+  "source": "स्रोत: News24, StockMarketWatch · 24 Dec 2026, US close"
+}
