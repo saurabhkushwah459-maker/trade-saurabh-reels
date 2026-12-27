@@ -1,0 +1,19 @@
+{
+  "slot": "afternoon",
+  "date_hi": "27 दिसंबर 2026 · रविवार",
+  "kicker": "IPO WATCH",
+  "headline": "कल खुलेंगे 3 नए IPO",
+  "headline_accent": "28 से 30 दिसंबर तक",
+  "stats": [
+    {"label": "Oswal Cables", "value": "₹435 Cr", "change": "₹100-106 प्राइस बैंड", "dir": "flat"},
+    {"label": "Transline Tech", "value": "₹429 Cr", "change": "₹252-265 प्राइस बैंड", "dir": "flat"},
+    {"label": "Shriram Food", "value": "₹150 Cr", "change": "₹52-57 प्राइस बैंड", "dir": "flat"}
+  ],
+  "points": [
+    "तीनों मेनबोर्ड IPO सोमवार 28 को खुलकर बुधवार 30 दिसंबर को बंद होंगे",
+    "लिस्टिंग 4 जनवरी 2027 को होने की उम्मीद है",
+    "Transline का पूरा IPO OFS है, यानी पैसा कंपनी नहीं, पुराने मालिकों को जाएगा"
+  ],
+  "learn": {"term": "प्राइस बैंड", "meaning": "IPO में एक शेयर की न्यूनतम और अधिकतम कीमत की रेंज। इसी के बीच आप बोली लगाते हैं।"},
+  "source": "स्रोत: IPOWatch, Business Today, 5paisa · 26 Dec 2026"
+}
