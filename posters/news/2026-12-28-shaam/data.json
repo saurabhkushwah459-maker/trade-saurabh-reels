@@ -1,0 +1,19 @@
+{
+  "slot": "evening",
+  "date_hi": "28 दिसंबर 2026 · सोमवार",
+  "kicker": "CLOSING HOUR",
+  "headline": "आख़िरी घंटे में खरीदारी",
+  "headline_accent": "Sensex 301 अंक ऊपर",
+  "stats": [
+    {"label": "Sensex (3 PM)", "value": "82,480", "change": "+301 (0.37%)", "dir": "up"},
+    {"label": "Nifty 50 (3 PM)", "value": "25,344", "change": "+64 (0.25%)", "dir": "up"},
+    {"label": "बढ़े / गिरे शेयर", "value": "1,526 / 2,601", "change": "गिरने वाले ज़्यादा", "dir": "down"}
+  ],
+  "points": [
+    "बैंक, IT और Realty शेयरों में खरीदारी से बाज़ार ऊपर आया",
+    "पर Smallcap करीब 0.5% गिरे, ज़्यादातर शेयर लाल रहे",
+    "ICICI Bank, Adani Ports, Bajaj Finance ने Nifty को सबसे ज़्यादा उठाया"
+  ],
+  "learn": {"term": "Market Breadth", "meaning": "कितने शेयर बढ़े और कितने गिरे। Index ऊपर हो पर ज़्यादा शेयर गिरें, तो तेज़ी कमज़ोर है।"},
+  "source": "स्रोत: Business Remedies · 28 Dec 2026, 3:41 PM (आँकड़े 3 बजे के)"
+}
