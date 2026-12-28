@@ -1,0 +1,19 @@
+{
+  "slot": "morning",
+  "date_hi": "28 दिसंबर 2026 · सोमवार",
+  "kicker": "PRE-MARKET",
+  "headline": "GIFT Nifty 148 अंक ऊपर",
+  "headline_accent": "आज हरी शुरुआत?",
+  "stats": [
+    {"label": "GIFT Nifty (7:01 AM)", "value": "25,429", "change": "+148.6 (0.59%)", "dir": "up"},
+    {"label": "Nifty 50 (24 Dec)", "value": "25,280.4", "change": "-245.6 (0.96%)", "dir": "down"},
+    {"label": "Brent कच्चा तेल", "value": "$87.52", "change": "0.50% नीचे", "dir": "down"}
+  ],
+  "points": [
+    "24 Dec को ~1% गिरावट के बाद आज बाज़ार हल्का ऊपर खुल सकता है",
+    "US बाज़ार रात में ऊपर बंद हुए, Dow 0.86% चढ़ा, यही सहारा है",
+    "आज नवंबर का IIP डेटा आएगा, कल 29 दिसंबर को मंथली एक्सपायरी"
+  ],
+  "learn": {"term": "GIFT Nifty", "meaning": "गुजरात के GIFT City में सुबह जल्दी चलने वाला Nifty का सौदा। इससे अंदाज़ा मिलता है कि बाज़ार कैसे खुलेगा।"},
+  "source": "स्रोत: DSIJ · 28 Dec 2026, 7:40 AM"
+}
