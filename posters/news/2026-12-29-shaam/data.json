@@ -1,0 +1,19 @@
+{
+  "slot": "evening",
+  "date_hi": "29 दिसंबर 2026 · मंगलवार",
+  "kicker": "CLOSING BELL",
+  "headline": "एक्सपायरी डे पर",
+  "headline_accent": "लाल निशान में बाज़ार",
+  "stats": [
+    {"label": "Sensex (3:32 PM)", "value": "82,059.60", "change": "-459.48 (0.56%)", "dir": "down"},
+    {"label": "Nifty (3:32 PM)", "value": "25,223.45", "change": "-167.20 (0.66%)", "dir": "down"},
+    {"label": "PSU Bank इंडेक्स", "value": "सबसे कमज़ोर", "change": "2% नीचे", "dir": "down"}
+  ],
+  "points": [
+    "बैंक और IT के बड़े शेयरों में बिकवाली, PSU बैंक सबसे ज़्यादा टूटे",
+    "कच्चा तेल $91 के पास, रुपया 93.5 पर, विदेशी संकेत भी कमज़ोर",
+    "साल की आख़िरी मंथली एक्सपायरी; BEL, Tata Consumer सबसे बड़े लूज़र"
+  ],
+  "learn": {"term": "PSU Bank", "meaning": "वो बैंक जिनमें सरकार की बड़ी हिस्सेदारी होती है, जैसे SBI, PNB और Bank of Baroda।"},
+  "source": "स्रोत: Business Standard · 29 Dec 2026, 3:32 PM"
+}
