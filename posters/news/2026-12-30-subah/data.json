@@ -1,0 +1,19 @@
+{
+  "slot": "morning",
+  "date_hi": "30 दिसंबर 2026 · बुधवार",
+  "kicker": "PRE-MARKET",
+  "headline": "GIFT Nifty 195 अंक ऊपर",
+  "headline_accent": "अच्छी शुरुआत के संकेत",
+  "stats": [
+    {"label": "GIFT Nifty (7:01 AM)", "value": "25,470", "change": "+195.15 (0.77%)", "dir": "up"},
+    {"label": "Nifty 50 (29 Dec)", "value": "25,274.85", "change": "-115.80 (0.46%)", "dir": "down"},
+    {"label": "FII ख़रीदारी (29 Dec)", "value": "₹4,731 Cr", "change": "नेट ख़रीद", "dir": "up"}
+  ],
+  "points": [
+    "कल की गिरावट के बाद आज बाज़ार हरे निशान में खुल सकता है",
+    "FII ने कल ₹4,731 करोड़ के शेयर ख़रीदे, ये अच्छा संकेत है",
+    "आज से Groww, Lenskart समेत 7 नए शेयर F&O में आ गए"
+  ],
+  "learn": {"term": "FII", "meaning": "विदेशी बड़े निवेशक (Foreign Institutional Investors)। ये ख़रीदें तो बाज़ार को अक्सर सहारा मिलता है।"},
+  "source": "स्रोत: DSIJ · 30 Dec 2026, 7:40 AM"
+}
