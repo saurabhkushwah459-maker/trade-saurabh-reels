@@ -1,0 +1,19 @@
+{
+  "slot": "afternoon",
+  "date_hi": "30 दिसंबर 2026 · बुधवार",
+  "kicker": "TOP MOVER",
+  "headline": "Dixon शेयर 11% से ज़्यादा",
+  "headline_accent": "धड़ाम, JV डील रद्द",
+  "stats": [
+    {"label": "Dixon Tech", "value": "11%+", "change": "भारी गिरावट", "dir": "down"},
+    {"label": "Sensex (9:39 AM)", "value": "82,892.62", "change": "+0.86%", "dir": "up"},
+    {"label": "Nifty (9:39 AM)", "value": "25,469.20", "change": "+0.77%", "dir": "up"}
+  ],
+  "points": [
+    "Dixon ने चीन की HKC के साथ डिस्प्ले बनाने वाला JV प्लान छोड़ दिया",
+    "बाज़ार हरा है, फिर भी एक ख़बर से एक शेयर बुरी तरह टूट सकता है",
+    "Kaynes Technology भी 7% से ज़्यादा फिसला"
+  ],
+  "learn": {"term": "JV (Joint Venture)", "meaning": "जब दो कंपनियाँ मिलकर एक नया बिज़नेस या कंपनी शुरू करती हैं, पैसा और मुनाफ़ा दोनों बाँटती हैं।"},
+  "source": "स्रोत: HDFC Sky · 30 Dec 2026, 10:54 AM"
+}
