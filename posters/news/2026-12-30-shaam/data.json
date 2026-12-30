@@ -1,0 +1,19 @@
+{
+  "slot": "evening",
+  "date_hi": "30 दिसंबर 2026 · बुधवार",
+  "kicker": "CLOSING BELL",
+  "headline": "Sensex 430 अंक टूटा",
+  "headline_accent": "सुबह की तेज़ी ग़ायब",
+  "stats": [
+    {"label": "Sensex", "value": "81,752.06", "change": "-429.92 (0.52%)", "dir": "down"},
+    {"label": "Nifty 50", "value": "25,078.65", "change": "-196.20 (0.78%)", "dir": "down"},
+    {"label": "Sensex दिन का High", "value": "82,940.27", "change": "वहाँ से 1,188 अंक नीचे", "dir": "down"}
+  ],
+  "points": [
+    "सुबह Sensex 758 अंक ऊपर था, दोपहर की बिकवाली ने सब खा लिया",
+    "US Fed मिनट्स का डर, एशिया कमज़ोर और रुपया भी गिरा",
+    "HDFC Bank, ICICI, Reliance गिरे; TCS, Infosys हरे में रहे"
+  ],
+  "learn": {"term": "Intraday High", "meaning": "दिन में इंडेक्स या शेयर जिस सबसे ऊँचे भाव तक गया। बंद भाव उससे काफ़ी नीचे हो, तो मतलब ऊपर जमकर बिकवाली हुई।"},
+  "source": "स्रोत: Yahoo Finance, The Hawk · 30 Dec 2026, 3:30 PM"
+}
