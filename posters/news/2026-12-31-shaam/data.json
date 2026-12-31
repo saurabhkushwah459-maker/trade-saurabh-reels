@@ -1,0 +1,19 @@
+{
+  "slot": "evening",
+  "date_hi": "31 दिसंबर 2026 · गुरुवार",
+  "kicker": "CLOSING BELL",
+  "headline": "साल का अंत तेज़ी से",
+  "headline_accent": "पर 2026 घाटे में गया",
+  "stats": [
+    {"label": "Sensex", "value": "82,155.24", "change": "+608.82 (0.75%)", "dir": "up"},
+    {"label": "Nifty 50", "value": "25,260.40", "change": "+181.75 (0.72%)", "dir": "up"},
+    {"label": "Nifty Metal", "value": "+1.92%", "change": "आज का टॉप सेक्टर", "dir": "up"}
+  ],
+  "points": [
+    "आज Sensex 609 अंक चढ़ा; मेटल, ऑटो, रियल्टी शेयर आगे रहे",
+    "पर पूरे 2026 में Nifty करीब 4% गिरा, 10 साल में पहली बार घाटा",
+    "Pharma शेयर 1.2% गिरे, साल के आखिर में मुनाफ़ावसूली हुई"
+  ],
+  "learn": {"term": "Annual Return", "meaning": "पूरे साल में इंडेक्स या शेयर कितना बढ़ा या घटा, यानी 1 जनवरी से 31 दिसंबर तक का हिसाब।"},
+  "source": "स्रोत: Upstox, Business Standard · 31 Dec 2026, 3:44 PM"
+}
