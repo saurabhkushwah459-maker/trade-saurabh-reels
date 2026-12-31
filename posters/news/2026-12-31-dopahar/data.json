@@ -1,0 +1,19 @@
+{
+  "slot": "afternoon",
+  "date_hi": "31 दिसंबर 2026 · गुरुवार",
+  "kicker": "MID-DAY",
+  "headline": "बाज़ार सपाट, कॉपर चमका",
+  "headline_accent": "केबल शेयर 10% तक उछले",
+  "stats": [
+    {"label": "Sensex (12 PM)", "value": "81,523.59", "change": "-0.03%", "dir": "down"},
+    {"label": "Nifty (12 PM)", "value": "25,084.85", "change": "+0.02%", "dir": "up"},
+    {"label": "Hindalco (9:50 AM)", "value": "+4.8%", "change": "Nifty में टॉप", "dir": "up"}
+  ],
+  "points": [
+    "अमेरिका ने कॉपर पर 15% टैक्स लगाया, 1 जनवरी 2027 से लागू",
+    "इस ख़बर से Polycab, KEI, Havells जैसे शेयर 10% तक चढ़े",
+    "ईरान तनाव से कच्चा तेल महंगा, इसलिए बाज़ार पर दबाव है"
+  ],
+  "learn": {"term": "Tariff (टैरिफ़)", "meaning": "बाहर से आने वाले सामान पर सरकार जो टैक्स लगाती है, उसे टैरिफ़ कहते हैं।"},
+  "source": "स्रोत: Business Standard · 31 Dec 2026, 12:41 PM"
+}
