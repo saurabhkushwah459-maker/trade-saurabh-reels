@@ -1,0 +1,19 @@
+{
+  "slot": "afternoon",
+  "date_hi": "1 जनवरी 2027 · शुक्रवार",
+  "kicker": "TOP MOVER",
+  "headline": "बाज़ार ने गिरावट संभाली",
+  "headline_accent": "Eicher 3.7% उछला",
+  "stats": [
+    {"label": "Sensex (11:23 AM)", "value": "82,306.67", "change": "+0.06%", "dir": "up"},
+    {"label": "Nifty (11:23 AM)", "value": "25,302.35", "change": "-0.03%", "dir": "down"},
+    {"label": "Eicher (12 PM)", "value": "₹8,801", "change": "+3.72%", "dir": "up"}
+  ],
+  "points": [
+    "Eicher की Royal Enfield ने दिसंबर में रिकॉर्ड 1,51,474 बाइक बेचीं (+46%)",
+    "सुबह की गिरावट के बाद Sensex हरे में लौटा, ऑटो शेयर सबसे मज़बूत",
+    "महंगे कच्चे तेल से रियल्टी, फार्मा और तेल-गैस शेयरों पर दबाव"
+  ],
+  "learn": {"term": "YoY", "meaning": "Year-on-Year यानी साल-दर-साल: इस महीने की तुलना पिछले साल के इसी महीने से, जैसे दिसंबर 2026 बनाम दिसंबर 2025।"},
+  "source": "स्रोत: EquityPandit, HDFC Sky · 1 Jan 2027, 12:12 PM"
+}
