@@ -1,0 +1,206 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:Se;src:url(NotoSerifDevanagari_800ExtraBold.ttf)}
+@font-face{font-family:Sa;src:url(NotoSansDevanagari_700Bold.ttf)}
+@font-face{font-family:La;src:url(NotoSans_700Bold.ttf)}
+:root{--p:#F7F0DE;--k:#181614;--r:#C42626;--l:#E8DEC4;--g:#16804A;--y:#B8860B}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:var(--p);font-family:Sa;color:var(--k)}
+#stage{position:absolute;inset:0;overflow:hidden}
+.paper{position:absolute;inset:0;background:var(--p) repeating-linear-gradient(transparent 0 71px,var(--l) 71px 73px)}
+.sc,.a{position:absolute}.sc{inset:0;transform-origin:540px 780px}
+.c{left:0;width:1080px;text-align:center}.se{font-family:Se;line-height:1.35}
+.g{color:var(--g)}.r{color:var(--r)}.y{color:var(--y)}
+#mast{top:58px;height:180px}#mast b{position:relative;top:18px;font:400 66px/1.4 Se}
+#mast i{position:absolute;left:60px;right:60px;height:5px;background:var(--k);top:152px}#mast i+i{top:163px;height:2px}
+#strip{top:240px;left:0;width:1080px;height:104px;background:var(--g);color:#fff;font-size:50px;line-height:100px;padding:0 54px}
+#strip span{position:absolute;right:54px;font:40px/104px La}
+.stamp{border:9px solid var(--r);border-radius:20px;color:var(--r);font-size:64px;line-height:1.45;padding:8px 38px;white-space:nowrap;background:#F7F0DEdd}
+.card{background:#FFFCF3;border:6px solid var(--k);border-radius:26px}
+.btn{border-radius:18px;color:#fff;text-align:center;white-space:nowrap}
+#cap{top:1210px;height:130px;display:flex;justify-content:center;align-items:center;gap:0 20px;font-size:58px;white-space:nowrap}
+#cap div{background:#FFFCF3;border-radius:22px;padding:14px 34px;display:flex;gap:18px;box-shadow:0 4px 0 #d9cda9}
+#prog{left:0;bottom:0;height:14px;background:var(--r)}
+svg{position:absolute;overflow:visible;left:0;top:0}
+</style><body><div id=stage></div><script>
+const S=document.getElementById('stage');
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),p=(t,s,d)=>cl((t-s)/d);
+const out=x=>1-(1-x)**3,io=x=>x<.5?4*x**3:1-(-2*x+2)**3/2,back=x=>x<=0?0:x>=1?1:1+2.7*(x-1)**3+1.7*(x-1)**2;
+const el=(par,css,html='',cls='')=>{const e=document.createElement('div');e.className='a '+cls;e.style.cssText=css;e.innerHTML=html;par.appendChild(e);return e};
+const svg=(par,h)=>{const e=document.createElementNS('http://www.w3.org/2000/svg','svg');e.setAttribute('width',1080);e.setAttribute('height',1920);e.innerHTML=h;par.appendChild(e);return e};
+const A=[];const on=f=>A.push(f);
+const pop=(e,s,d=.45,rot=0)=>on(t=>{const x=p(t,s,d);e.style.opacity=x>0?1:0;e.style.transform=`rotate(${rot}deg) scale(${back(x)})`});
+const slam=(e,s,rot=-8)=>on(t=>{const x=p(t,s,.35);e.style.opacity=x>0?cl(x*3):0;e.style.transform=`rotate(${rot}deg) scale(${1+2.2*(1-out(x))})`});
+const rise=(e,s,d=.5,dx=0,dy=70)=>on(t=>{const x=p(t,s,d),b=back(x);e.style.opacity=cl(x*4);e.style.transform=`translate(${dx*(1-b)}px,${dy*(1-b)}px)`});
+const draw=(q,s,d)=>{q.setAttribute('pathLength',1);q.style.strokeDasharray='1 1';on(t=>{const x=io(p(t,s,d));q.style.strokeDashoffset=1-x;q.style.opacity=x>0?1:0})};
+const photo=(par,n,h,css)=>el(par,css,`<img src="${n}.png" style="height:${h}px;display:block;filter:drop-shadow(0 6px 10px #0003)">`);
+const mk=(a,b,f=1)=>{const d=document.createElement('div');d.className='sc';S.appendChild(d);on(t=>{const v=t>=a&&t<b;d.style.display=v?'':'none';if(v&&f)d.style.transform=`scale(${1+.03*io(p(t,a,b-a))})`});return d};
+const pg=document.createElement('div');pg.className='paper';S.appendChild(pg);
+
+// ---- scenes (1 Jan 2027: Stop Loss क्यों ज़रूरी?, बेसिक)
+const BL='#1F5F99',RD='#C42626',GR='#16804A';let K=[],E=[];
+const OS=52.78,ZS=56.6,TE=57.3;
+function thumb(par){
+ el(par,'left:56px;top:384px;font-size:168px;white-space:nowrap','Stop Loss','se');
+ el(par,'left:60px;top:610px;font-size:124px;white-space:nowrap','क्यों ज़रूरी?','se g');
+ el(par,'left:64px;top:810px;width:470px;height:13px;background:var(--r)');
+ svg(par,`<path d="M560 1130H1030" stroke="${RD}" stroke-width="7" stroke-dasharray="18 14"/><path d="M570 1060L650 990L720 1030L800 940L870 1130" fill="none" stroke="${GR}" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/><path d="M870 1130L940 1290L1010 1390" fill="none" stroke="${RD}" stroke-width="10" stroke-dasharray="4 22" stroke-linecap="round" opacity=".55"/><circle cx="870" cy="1130" r="52" fill="none" stroke="${RD}" stroke-width="9"/>`);
+ el(par,'left:910px;top:1062px;font:40px La;color:'+RD,'₹95');
+ photo(par,'point_side_talk',1000,'left:-30px;top:850px');
+ el(par,'left:660px;top:1440px;transform:rotate(-8deg)','बचाव','stamp');
+}
+const act=(par,txt,x,y,fs,s,cls='',how='pop')=>{const w=el(par,`left:0;width:1080px;top:${y}px;text-align:center;font-size:${fs}px;white-space:nowrap`,`<span style="display:inline-block">${txt}</span>`,'se '+cls);const i=w.firstChild;w.style.left=x+'px';
+ on(t=>{const k=p(t,s(),how=='slam'?.32:.45);i.style.opacity=k>0?cl(k*4):0;const idle=Math.sin((t-s())*3+x)*5*cl((t-s()-.5)*2);
+  i.style.transform=how=='slam'?`scale(${1+2.4*(1-out(k))})`:how=='drop'?`translateY(${-420*(1-back(k))+idle}px) rotate(${-14*(1-back(k))}deg)`:how=='spin'?`rotate(${-180*(1-back(k))}deg) scale(${back(k)})`:how=='side'?`translateX(${-900*(1-back(k))}px) skewX(${18*(1-out(k))}deg)`:`translateY(${idle}px) scale(${back(k)})`});return i};
+const cross=(par,d1,d2,s,w=24)=>{const q=svg(par,`<path d="${d1}" fill="none" stroke="#C42626" stroke-width="${w}" stroke-linecap="round"/><path d="${d2}" fill="none" stroke="#C42626" stroke-width="${w}" stroke-linecap="round"/>`);drawK(q.children[0],s,.22);drawK(q.children[1],()=>s()+.18,.22);return q};
+const shake=(sc,s,a=12)=>on(t=>{const S0=s();if(t>S0&&t<S0+.4){const d=(1-p(t,S0,.4))*a;sc.style.transform=`translate(${d*Math.sin(t*95)}px,${d*Math.cos(t*80)}px)`}});
+const pline=(par,pts,s,e,col,w=12,dots=[])=>{let L=[0];for(let i=1;i<pts.length;i++)L.push(L[i-1]+Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]));const T=L[L.length-1];
+ const g=svg(par,`<path d="M${pts.map(a=>a.join(' ')).join('L')}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"/>`+dots.map(i=>`<circle cx="${pts[i][0]}" cy="${pts[i][1]}" r="15" fill="${RD}"/>`).join(''));
+ const q=g.children[0];q.setAttribute('pathLength',1);q.style.strokeDasharray='1 1';
+ on(t=>{const x=io(p(t,s(),e()-s()));q.style.strokeDashoffset=1-x;q.style.opacity=x>0?1:0;dots.forEach((i,j)=>{const c=g.children[1+j],k=back(cl((x*T-L[i])/40));c.setAttribute('r',15*k);c.style.opacity=k>0?1:0})});return g};
+// time-deferred helpers (K is filled at init)
+const k=i=>()=>K[i];const kk=(i,d)=>()=>K[i]+d;
+const popK=(e,s,d=.45,rot=0)=>on(t=>{const x=p(t,s(),d);e.style.opacity=x>0?1:0;e.style.transform=`rotate(${rot}deg) scale(${back(x)})`});
+const slamK=(e,s,rot=-8)=>on(t=>{const x=p(t,s(),.35);e.style.opacity=x>0?cl(x*3):0;e.style.transform=`rotate(${rot}deg) scale(${1+2.2*(1-out(x))})`});
+const riseK=(e,s,d=.5,dx=0,dy=70)=>on(t=>{const x=p(t,s(),d),b=back(x);e.style.opacity=cl(x*4);e.style.transform=`translate(${dx*(1-b)}px,${dy*(1-b)}px)`});
+const drawK=(q,s,d)=>{q.setAttribute('pathLength',1);q.style.strokeDasharray='1 1';on(t=>{const x=io(p(t,s(),d));q.style.strokeDashoffset=1-x;q.style.opacity=x>0?1:0})};
+const mkK=(a,b,f=1)=>{const d=document.createElement('div');d.className='sc';S.appendChild(d);on(t=>{const A0=a(),B0=b();const v=t>=A0&&t<B0;d.style.display=v?'':'none';if(v&&f)d.style.transform=`scale(${1+.03*io(p(t,A0,B0-A0))})`});return d};
+const hdr=(par,phases)=>{const h=el(par,'top:392px;font-size:80px','','c se');on(t=>{let cur=phases[0];phases.forEach(ph=>{if(t>=ph[0]())cur=ph});h.innerHTML=cur[1];h.style.transform=`scale(${.7+.3*back(p(t,cur[0](),.4))})`});return h};
+
+
+const T0=mk(0,1.3,0);thumb(T0);
+
+// ---- hook: bought, it falls
+const Hk=mkK(()=>.7,kk(16,-.05));const hp=el(Hk,'inset:0','','paper');hp.style.position='absolute';
+act(Hk,'Share खरीदा…',0,420,130,k(1),'g','drop');
+const hy=v=>870+(100-v)*9;
+const hg=pline(Hk,[[120,hy(96)],[260,hy(101)],[380,hy(99)],[470,hy(103)],[600,hy(92)],[720,hy(86)],[850,hy(74)],[960,hy(66)]],k(3),k(6),RD,13);
+const hl=el(Hk,'left:640px;top:1080px;font-size:72px;color:'+RD,'गिरा!','se');popK(hl,k(5));
+act(Hk,'अब क्या करोगे?',0,640,96,k(7),'','side');
+on(t=>{const x=t>K[11]-.1;hg.style.opacity=x?.15:1;hl.style.opacity=x?.15:hl.style.opacity});
+const hs=el(Hk,'left:170px;top:880px;font-size:150px;transform:rotate(-6deg)','Stop Loss','stamp');slamK(hs,k(13),-6);
+on(t=>{const x=io(p(t,.7,.6));Hk.style.clipPath=x>=1?'none':`polygon(${1080-1300*x+110}px 0,1080px 0,1080px 1920px,${1080-1300*x}px 1920px)`});
+shake(Hk,k(13),16);
+
+// ---- brake: car stops before the edge
+const Bk=mkK(kk(16,-.05),kk(31,-.05));
+hdr(Bk,[[kk(16,-.05),'गाड़ी का <span class=g>ब्रेक</span>'],[k(20),'ब्रेक = रुकना? <span class=r>नहीं</span>'],[k(25),'ब्रेक = <span class=g>बचाव</span>']]);
+const road=svg(Bk,`<path d="M60 1080H800" stroke="#181614" stroke-width="10"/><path d="M800 1080V1180" stroke="#181614" stroke-width="10"/><path d="M800 1080L840 1180H1040" fill="none" stroke="#b9ad92" stroke-width="6" stroke-dasharray="12 12"/>
+<g fill="${RD}"><path d="M700 1000l26 -48 26 48z"/></g><text x="726" y="994" text-anchor="middle" font-family="La" font-size="30" fill="#fff">!</text>
+<g id=car><rect x="-150" y="-110" width="300" height="80" rx="22" fill="${GR}" stroke="#181614" stroke-width="7"/><path d="M-90 -110L-55 -165H60L100 -110Z" fill="#FFFCF3" stroke="#181614" stroke-width="7" stroke-linejoin="round"/><path d="M0 -160V-112" stroke="#181614" stroke-width="6"/>
+<g id=w1><circle cx="-85" cy="-28" r="30" fill="#181614"/><path d="M-85 -50V-6M-107 -28H-63" stroke="#F7F0DE" stroke-width="5"/></g><g id=w2><circle cx="85" cy="-28" r="30" fill="#181614"/><path d="M85 -50V-6M63 -28H107" stroke="#F7F0DE" stroke-width="5"/></g>
+<g id=sk fill="none" stroke="${RD}" stroke-width="6" stroke-linecap="round"><path d="M-170 -20H-230"/><path d="M-170 -50H-250"/><path d="M-170 -80H-220"/></g></g>`);
+const carX=t=>{const a=K[16],b=K[25];const x=out(p(t,a,b-a));return 120+560*x};
+on(t=>{const x=carX(t),c=road.querySelector('#car');const stop=t>K[25]-.4;const tilt=stop?-3*Math.sin(Math.PI*p(t,K[25]-.4,.6)):0;
+ c.setAttribute('transform',`translate(${x} 1076) rotate(${tilt})`);const r=x*1.9;
+ ['#w1','#w2'].forEach((w,i)=>road.querySelector(w).setAttribute('transform',`rotate(${r} ${i?85:-85} -28)`));
+ road.querySelector('#sk').style.opacity=t>K[24]-.3&&t<K[26]?1:0;road.style.opacity=p(t,K[16]-.05,.3)});
+const ok=el(Bk,'left:280px;top:800px;font-size:88px;color:'+GR,'✓ बच गए!','se');popK(ok,kk(26,.1));
+shake(Bk,kk(25,-.35),8);
+
+// ---- numbers: with stop vs without
+const Nm=mkK(kk(31,-.05),kk(60,-.05),0);
+const yP=v=>600+(100-v)*12.6;
+hdr(Nm,[[kk(31,-.05),'<span class=g>₹100</span> × 20 Share'],[k(38),'Stop Loss <span class=r>₹95</span>'],[k(48),'बिना <span class=r>Stop Loss?</span>']]);
+const ax=svg(Nm,`<path d="M110 540V1160H1010" fill="none" stroke="#181614" stroke-width="5"/><path id=s95 d="M110 ${yP(95)}H1010" stroke="${RD}" stroke-width="7" stroke-dasharray="22 14"/><path d="M110 ${yP(100)}H1010" stroke="#b9ad92" stroke-width="4" stroke-dasharray="8 10"/>`);
+drawK(ax.querySelector('#s95'),kk(38,.1),.6);
+const l100=el(Nm,`left:880px;top:${yP(100)-58}px;font:38px La;color:#5d5546`,'₹100');riseK(l100,k(33),.4,0,20);
+const l95=el(Nm,`left:880px;top:${yP(95)+8}px;font:38px La;color:${RD}`,'₹95');riseK(l95,k(40),.4,0,20);
+const tot=el(Nm,'left:130px;top:700px;font-size:54px;background:#F7F0DEcc;padding:0 10px','= ₹2,000 लगाए','se');popK(tot,kk(36,.3));on(t=>tot.style.visibility=t>K[38]?'hidden':'');
+const pa=[[130,yP(100)],[260,yP(101.5)],[380,yP(98.5)],[470,yP(95)]];
+const pb=[[470,yP(95)],[580,yP(88)],[660,yP(83)],[760,yP(72)],[860,yP(64)],[960,yP(58)]];
+const g1=pline(Nm,pa,kk(38,.3),k(42),'#181614',12);
+const ex=svg(Nm,`<circle cx="470" cy="${yP(95)}" r="46" fill="none" stroke="${GR}" stroke-width="9"/>`);drawK(ex.children[0],k(42),.4);
+const exl=el(Nm,`left:370px;top:${yP(95)+52}px;font-size:50px;color:${GR}`,'Exit','se');popK(exl,kk(42,.2));
+const g2=pline(Nm,pb,k(51),k(54),RD,12);
+const l58=el(Nm,`left:700px;top:${yP(58)-55}px;font-size:56px;color:${RD}`,'₹58','se');popK(l58,k(52));
+on(t=>{const no=t>K[48]-.05;ax.querySelector('#s95').style.opacity=no?.2:'';l95.style.visibility=ex.style.visibility=exl.style.visibility=no?'hidden':''});
+const nx=cross(Nm,'M640 630L720 700','M720 630L640 700',k(49),10);
+// result cards
+const c1=el(Nm,'left:300px;top:1390px;width:340px;height:150px;border-color:'+GR,'','card');popK(c1,k(44));
+el(c1,'left:0;top:6px;width:328px;text-align:center;font-size:36px;color:'+GR,'Stop के साथ');
+const v1=el(c1,'left:0;top:54px;width:328px;text-align:center;font-size:66px;color:'+GR,'','se');
+const c2=el(Nm,'left:680px;top:1390px;width:350px;height:150px;border-color:'+RD,'','card');popK(c2,k(56));
+el(c2,'left:0;top:6px;width:338px;text-align:center;font-size:36px;color:'+RD,'बिना Stop');
+const v2=el(c2,'left:0;top:54px;width:338px;text-align:center;font-size:66px;color:'+RD,'','se');
+const fmt=n=>'−₹'+Math.round(n).toLocaleString('en-IN');
+on(t=>{v1.textContent=fmt(100*out(p(t,K[45],.6)));v2.textContent=fmt(840*out(p(t,K[57],1.0)))});
+const s8=el(Nm,'left:420px;top:1045px;font-size:46px;color:'+RD+';background:#F7F0DEee;padding:0 10px','₹42 × 20','se');popK(s8,kk(57,.2));
+shake(Nm,k(57),9);
+
+// ---- myth
+const My=mkK(kk(60,-.05),kk(73,-.05),0);
+hdr(My,[[kk(60,-.05),'सबसे बड़ी <span class=r>गलतफ़हमी</span>'],[k(69),'कई बार <span class=r>नहीं आता</span>']]);
+const mq=el(My,'left:90px;top:560px;width:720px;height:210px','','card');popK(mq,kk(64,-.1),.4);
+el(mq,'left:0;top:22px;width:708px;text-align:center;font-size:70px;line-height:1.35','“रुक जाओ,<br>वापस आएगा…”','se');
+const mx=cross(My,'M860 600L1000 730','M1000 600L860 730',k(68),20);
+const ms=el(My,'left:270px;top:850px;font-size:96px','गलतफ़हमी!','stamp');slamK(ms,k(68));
+shake(My,k(68),14);
+const yM=v=>870+(100-v)*6.5;
+const mp=pline(My,[[120,yM(100)],[260,yM(92)],[360,yM(96)],[480,yM(80)],[580,yM(86)],[720,yM(62)],[830,yM(66)],[960,yM(50)]],k(69),k(72),RD,12);
+const mw=el(My,'left:470px;top:'+(yM(96)-130)+'px;font-size:52px;color:#5d5546','वापसी?','se');popK(mw,kk(70,.1));
+on(t=>{const a=t>K[69]-.05;[mq,mx,ms].forEach(e=>e.style.visibility=a?'hidden':'');mp.style.visibility=mw.style.visibility=a?'':'hidden'});
+
+// ---- news
+const Nw=mkK(kk(73,-.05),kk(90,-.05));
+const wt=el(Nw,'left:330px;top:385px;font-size:54px;transform:rotate(-3deg)','ताज़ा खबर','stamp');popK(wt,kk(73,.05),.4,-3);
+const w0=el(Nw,'top:520px;font-size:80px','आजतक · 24 Dec','c se');riseK(w0,kk(74,.1));
+const w1=el(Nw,'top:645px;font-size:70px','<span class=g>3</span> Share · <span class=g>3</span> दिन','c se');riseK(w1,k(81));
+const wn=el(Nw,'top:722px;font-size:140px;color:'+RD,'','c se');
+on(t=>{const x=p(t,K[87],.35);wn.style.opacity=x>0?1:0;wn.textContent='−'+Math.round(42*out(p(t,K[87],.9)))+'%';wn.style.transform=`scale(${back(x)})`});
+const BB=1130;const bars=svg(Nw,`<rect id=b1 x="250" y="${BB-150}" width="230" height="150" fill="${GR}"/><rect id=b2 x="600" y="${BB-87}" width="230" height="87" fill="${RD}"/>`);
+const bl1=el(Nw,`left:250px;top:${BB-150-50}px;width:230px;text-align:center;font:36px La;color:${GR}`,'पहले');
+const bl2=el(Nw,`left:600px;top:${BB-87-50}px;width:230px;text-align:center;font:36px La;color:${RD}`,'3 दिन बाद');
+on(t=>{const g=out(p(t,K[81]+.2,.5));const g2=out(p(t,K[87]+.1,.7));const b1=bars.querySelector('#b1'),b2=bars.querySelector('#b2');
+ b1.setAttribute('height',150*g);b1.setAttribute('y',BB-150*g);const h2=150-63*g2;b2.setAttribute('height',h2*g);b2.setAttribute('y',BB-h2*g);bl1.style.opacity=g;bl2.style.opacity=g2});
+const wnm=el(Nw,'top:1142px;font-size:34px;color:#5d5546','Motisons · Hubtown · AGI Infra','c');riseK(wnm,kk(82,.2));
+const ws=el(Nw,'top:1400px;font-size:32px;color:#5d5546','स्रोत: आजतक · 24 Dec 2026, 12:33 PM','c');riseK(ws,kk(74,.4));
+
+// ---- formula
+const Fm=mkK(kk(90,-.05),kk(100,-.05),0);
+const fm0=el(Fm,'top:392px;font-size:84px','याद रखो','c se r');popK(fm0,k(91));
+const fc=el(Fm,'left:90px;top:540px;width:900px;height:560px','','card');popK(fc,kk(91,.3),.4);
+act(Fm,'Loss',0,570,120,k(93),'r','side');act(Fm,'=',0,710,100,k(94),'','spin');act(Fm,'(खरीद − Stop)',0,810,104,k(95),'','drop');act(Fm,'× Share',0,945,110,k(98),'g','drop');
+const fe=el(Fm,'top:1120px;font-size:52px;color:#5d5546','(₹100 − ₹95) × 20 = ₹100','c se');riseK(fe,kk(99,.35),.4,0,30);
+
+// ---- IQ
+const Q=mkK(kk(100,-.05),()=>OS);
+const q0=el(Q,'left:300px;top:380px;font-size:72px','दिमाग़ी सवाल','stamp');slamK(q0,k(101),-5);
+const q1=el(Q,'top:530px;font-size:64px;line-height:1.4','<span class=g>₹200</span> पर <span class=g>10</span> Share','c se');riseK(q1,k(104));
+const q2=el(Q,'top:622px;font-size:64px;line-height:1.4','Stop Loss <span class=r>₹190</span>','c se');riseK(q2,k(110));
+const q3=el(Q,'top:714px;font-size:60px;line-height:1.4','Stop लगा, Loss कितना?','c se');riseK(q3,k(115));
+[['A','₹10',120],['B','₹100',123],['C','₹190',126]].forEach(([a,b,i],j)=>{const e=el(Q,`left:230px;top:${835+j*124}px;width:620px;height:108px;font-size:64px;line-height:116px;padding-left:130px;font-family:Se`,`<span style="position:absolute;left:18px;top:9px;width:78px;height:78px;border-radius:50%;background:#181614;color:#fff;text-align:center;font:48px/78px La">${a}</span>${b}`,'card');riseK(e,k(i),.55,-1000,0)});
+const QH=()=>E[134]+.05;
+const qr=svg(Q,'<circle cx="905" cy="470" r="62" fill="#FFFCF3" stroke="#E8DEC4" stroke-width="14"/><circle id=k cx="905" cy="470" r="62" fill="none" stroke="#C42626" stroke-width="14" transform="rotate(-90 905 470)" pathLength="1" stroke-dasharray="1 1"/><text id=n x="905" y="491" text-anchor="middle" font-family="La" font-size="60" fill="#181614"></text>');
+on(t=>{const s=QH();const v=t>=s;qr.style.opacity=v?1:0;const x=p(t,s,3);qr.querySelector('#k').style.strokeDashoffset=x;qr.querySelector('#n').textContent=Math.max(1,Math.ceil(3-3*x))});
+// ---- outro
+const O=mk(OS,ZS+.6,0);
+const o1=el(O,'top:400px;font-size:84px','रोज़ की Daily News','c se');pop(o1,OS+.1);
+const or=svg(O,'<defs><linearGradient id=gr><stop offset="0" stop-color="#C42626"/><stop offset="1" stop-color="#16804A"/></linearGradient><clipPath id=cc><circle cx="540" cy="760" r="172"/></clipPath></defs><circle cx="540" cy="760" r="200" fill="none" stroke="url(#gr)" stroke-width="18" stroke-dasharray="120 24" id=sr /><circle cx="540" cy="760" r="172" fill="#DDEBDD"/><image href="thumbs_up.png" x="355" y="598" width="370" clip-path="url(#cc)"/>');
+on(t=>or.querySelector('#sr').setAttribute('transform',`rotate(${(t-50)*50} 540 760)`));
+el(O,'top:985px;font:46px La','@trade_saurabh','c');
+const o2=el(O,'left:330px;top:1070px;width:420px;height:108px;font-size:58px;line-height:102px;background:var(--r)','Follow करो','btn');popK(o2,k(142));
+on(t=>{const s=K[142]+.5;if(t>=s){const y=t<s+.25;o2.textContent=y?'Follow करो':'Following';o2.style.background=y?'var(--r)':'var(--g)';o2.style.transform=`scale(${1-.09*Math.sin(Math.PI*p(t,s+.1,.3))})`}});
+const o3=el(O,'top:1210px;font-size:76px','और Story देखो','c se');popK(o3,k(144));
+// ---- loop page
+const Z=mk(ZS,99,0);el(Z,'inset:0','','paper').style.position='absolute';thumb(Z);
+on(t=>{const x=io(p(t,ZS,.6));Z.style.clipPath=x>=1?'none':`polygon(${1080-1300*x+110}px 0,1080px 0,1080px 1920px,${1080-1300*x}px 1920px)`});
+
+// ---- masthead over everything
+el(S,'','<b>बाज़ार अख़बार</b><i></i><i></i>','c').id='mast';el(S,'','बेसिक क्लास<span>@trade_saurabh</span>').id='strip';
+// ---- coin mascot
+const co=svg(S,`<g id=co><ellipse cx="0" cy="106" rx="70" ry="10" fill="#0002"/><path d="M-34 78V104M34 78V104" stroke="#181614" stroke-width="10" stroke-linecap="round"/><g id=arms></g><circle r="88" fill="#E3B23C" stroke="#181614" stroke-width="8"/><circle r="68" fill="none" stroke="#B8860B" stroke-width="5"/><path d="M-74-62Q0-122 74-62L62-42Q0-92-62-42Z" fill="#C42626" stroke="#181614" stroke-width="6" stroke-linejoin="round"/><g id=face></g></g>`);
+const mood=t=>t<K[13]?'o':t<K[16]?'j':t<K[25]?'t':t<K[31]?'h':t<K[42]?'t':t<K[48]?'h':t<K[56]?'o':t<K[61]?'x':t<K[68]?'t':t<K[69]?'x':t<K[74]?'t':t<K[87]?'o':t<K[91]?'x':t<K[100]?'j':t<OS?'t':'j';
+on(t=>{co.style.opacity=t>1.0&&t<ZS+.1?1:0;const m=mood(t),bl=(t%3.1)<.12?.12:1;const ey=m=='o'?17:12;
+ const arm=m=='x'?'M-84 10Q-130-60-58-74M84 10Q130-60 58-74':m=='j'?'M-84 0L-128-56M84 0L128-56':m=='t'?'M-84 20L-118 50M84 24Q110 70 26 60':m=='o'?'M-84 6L-126-14M84 6L126-14':'M-84 20L-118 50M84 6L130-30';
+ co.querySelector('#arms').innerHTML=`<path d="${arm}" fill="none" stroke="#181614" stroke-width="10" stroke-linecap="round"/>`;
+ const mouth={o:'<ellipse cx="0" cy="42" rx="15" ry="19" fill="#181614"/>',h:'<path d="M-28 32Q0 60 28 32" fill="none" stroke="#181614" stroke-width="8" stroke-linecap="round"/>',j:'<path d="M-32 28Q0 78 32 28Z" fill="#181614"/>',t:'<path d="M-18 42L20 36" stroke="#181614" stroke-width="8" stroke-linecap="round"/>',x:'<path d="M-26 50Q0 24 26 50" fill="none" stroke="#181614" stroke-width="8" stroke-linecap="round"/>'}[m];
+ co.querySelector('#face').innerHTML=(m=='x'?'<path d="M-42-14L-20 6M-20-14L-42 6M20-14L42 6M42-14L20 6" stroke="#181614" stroke-width="8" stroke-linecap="round"/>':`<ellipse cx="-30" cy="-4" rx="${ey*.8}" ry="${ey*bl}" fill="#181614"/><ellipse cx="30" cy="-4" rx="${ey*.8}" ry="${ey*bl}" fill="#181614"/>`)+mouth;
+ const hop=m=='j'?Math.abs(Math.sin(t*6))*22:Math.sin(t*3)*5;const s=back(p(t,1.0,.5));
+ co.querySelector('#co').setAttribute('transform',`translate(${160+(m=='x'?Math.sin(t*50)*5:0)} ${1560-hop}) scale(${s*1.0})`)});
+// ---- captions
+const C=el(S,'','','c');C.id='cap';let CAP=[];
+on(t=>{const L=CAP.find((l,i)=>t>=l[0][0]-.05&&t<(CAP[i+1]?CAP[i+1][0][0]-.05:OS));if(!L||t<.75||t>OS){C.innerHTML='';return}
+ C.innerHTML='<div>'+L.map((w,i)=>{const n=L[i+1]?L[i+1][0]:1e9;const c=t<w[0]?'#a89d86':t<Math.min(n,w[1]+.25)?'#B8860B':'#181614';return `<span style="color:${c}">${w[2]}</span>`}).join('')+'</div>'});
+const P=el(S,'');P.id='prog';on(t=>P.style.width=1080*cl(t/TE)+'px');
+window.go=t=>A.forEach(f=>f(t));
+window.init=async c=>{CAP=c.CAP;K=c.K;E=c.E;await document.fonts.load('20px Se','अ');await document.fonts.load('20px Sa','अ');await document.fonts.load('20px La','a');await Promise.all([...document.images].map(i=>i.decode()));go(0)};
+</script>
