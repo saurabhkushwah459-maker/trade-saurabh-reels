@@ -1,0 +1,19 @@
+{
+  "slot": "evening",
+  "date_hi": "1 जनवरी 2027 · शुक्रवार",
+  "kicker": "CLOSING BELL",
+  "headline": "नए साल का पहला दिन सपाट",
+  "headline_accent": "ऑटो-FMCG चमके",
+  "stats": [
+    {"label": "Sensex", "value": "82,225.70", "change": "-23.49 (0.03%)", "dir": "down"},
+    {"label": "Nifty 50", "value": "25,292.80", "change": "-17.10 (0.07%)", "dir": "down"},
+    {"label": "Nifty Midcap 100", "value": "-0.12%", "change": "Smallcap +0.07%", "dir": "flat"}
+  ],
+  "points": [
+    "सुबह Sensex 300+ अंक गिरा था, पर आख़िर में लगभग सपाट बंद",
+    "ऑटो-FMCG में ख़रीदारी, महंगे तेल से Oil & Gas सबसे कमज़ोर",
+    "गिरने वाले शेयरों से दोगुने से ज़्यादा शेयर चढ़े, breadth पॉज़िटिव"
+  ],
+  "learn": {"term": "Market Breadth", "meaning": "कितने शेयर चढ़े और कितने गिरे, इसका हिसाब। Nifty सपाट हो पर ज़्यादा शेयर चढ़ें तो माहौल अच्छा माना जाता है।"},
+  "source": "स्रोत: Business Standard, Business Remedies · 1 Jan 2027, 3:43 PM"
+}
