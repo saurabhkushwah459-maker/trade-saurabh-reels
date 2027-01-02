@@ -1,0 +1,225 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:Se;src:url(NotoSerifDevanagari_800ExtraBold.ttf)}
+@font-face{font-family:Sa;src:url(NotoSansDevanagari_700Bold.ttf)}
+@font-face{font-family:La;src:url(NotoSans_700Bold.ttf)}
+:root{--p:#F7F0DE;--k:#181614;--r:#C42626;--l:#E8DEC4;--g:#16804A;--y:#B8860B}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:var(--p);font-family:Sa;color:var(--k)}
+#stage{position:absolute;inset:0;overflow:hidden}
+.paper{position:absolute;inset:0;background:var(--p) repeating-linear-gradient(transparent 0 71px,var(--l) 71px 73px)}
+.sc,.a{position:absolute}.sc{inset:0;transform-origin:540px 780px}
+.c{left:0;width:1080px;text-align:center}.se{font-family:Se;line-height:1.35}
+.g{color:var(--g)}.r{color:var(--r)}.y{color:var(--y)}
+#mast{top:58px;height:180px}#mast b{position:relative;top:18px;font:400 66px/1.4 Se}
+#mast i{position:absolute;left:60px;right:60px;height:5px;background:var(--k);top:152px}#mast i+i{top:163px;height:2px}
+#strip{top:240px;left:0;width:1080px;height:104px;background:var(--g);color:#fff;font-size:50px;line-height:100px;padding:0 54px}
+#strip span{position:absolute;right:54px;font:40px/104px La}
+.stamp{border:9px solid var(--r);border-radius:20px;color:var(--r);font-size:64px;line-height:1.45;padding:8px 38px;white-space:nowrap;background:#F7F0DEdd}
+.card{background:#FFFCF3;border:6px solid var(--k);border-radius:26px}
+.btn{border-radius:18px;color:#fff;text-align:center;white-space:nowrap}
+#cap{top:1210px;height:130px;display:flex;justify-content:center;align-items:center;gap:0 20px;font-size:58px;white-space:nowrap}
+#cap div{background:#FFFCF3;border-radius:22px;padding:14px 34px;display:flex;gap:18px;box-shadow:0 4px 0 #d9cda9}
+#prog{left:0;bottom:0;height:14px;background:var(--r)}
+svg{position:absolute;overflow:visible;left:0;top:0}
+</style><body><div id=stage></div><script>
+const S=document.getElementById('stage');
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),p=(t,s,d)=>cl((t-s)/d);
+const out=x=>1-(1-x)**3,io=x=>x<.5?4*x**3:1-(-2*x+2)**3/2,back=x=>x<=0?0:x>=1?1:1+2.7*(x-1)**3+1.7*(x-1)**2;
+const el=(par,css,html='',cls='')=>{const e=document.createElement('div');e.className='a '+cls;e.style.cssText=css;e.innerHTML=html;par.appendChild(e);return e};
+const svg=(par,h)=>{const e=document.createElementNS('http://www.w3.org/2000/svg','svg');e.setAttribute('width',1080);e.setAttribute('height',1920);e.innerHTML=h;par.appendChild(e);return e};
+const A=[];const on=f=>A.push(f);
+const pop=(e,s,d=.45,rot=0)=>on(t=>{const x=p(t,s,d);e.style.opacity=x>0?1:0;e.style.transform=`rotate(${rot}deg) scale(${back(x)})`});
+const slam=(e,s,rot=-8)=>on(t=>{const x=p(t,s,.35);e.style.opacity=x>0?cl(x*3):0;e.style.transform=`rotate(${rot}deg) scale(${1+2.2*(1-out(x))})`});
+const rise=(e,s,d=.5,dx=0,dy=70)=>on(t=>{const x=p(t,s,d),b=back(x);e.style.opacity=cl(x*4);e.style.transform=`translate(${dx*(1-b)}px,${dy*(1-b)}px)`});
+const draw=(q,s,d)=>{q.setAttribute('pathLength',1);q.style.strokeDasharray='1 1';on(t=>{const x=io(p(t,s,d));q.style.strokeDashoffset=1-x;q.style.opacity=x>0?1:0})};
+const photo=(par,n,h,css)=>el(par,css,`<img src="${n}.png" style="height:${h}px;display:block;filter:drop-shadow(0 6px 10px #0003)">`);
+const mk=(a,b,f=1)=>{const d=document.createElement('div');d.className='sc';S.appendChild(d);on(t=>{const v=t>=a&&t<b;d.style.display=v?'':'none';if(v&&f)d.style.transform=`scale(${1+.03*io(p(t,a,b-a))})`});return d};
+const pg=document.createElement('div');pg.className='paper';S.appendChild(pg);
+
+// ---- scenes (2 Jan 2027: एक Trade में कितना Risk? 2% Rule, बेसिक)
+const BL='#1F5F99',RD='#C42626',GR='#16804A';let K=[],E=[],OS=50,ZS=54,TE=55;
+function thumb(par){
+ el(par,'left:56px;top:384px;font-size:120px;white-space:nowrap','एक Trade में','se');
+ el(par,'left:56px;top:560px;font-size:150px;white-space:nowrap','कितना Risk?','se g');
+ el(par,'left:64px;top:800px;width:520px;height:13px;background:var(--r)');
+ svg(par,`<path d="M600 960V1330H1030" fill="none" stroke="#181614" stroke-width="6"/><path d="M600 1250H1030" stroke="${RD}" stroke-width="7" stroke-dasharray="18 14"/><path d="M620 1180L700 1100L770 1140L850 1040L920 1090L1010 990" fill="none" stroke="${GR}" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>`);
+ el(par,'left:880px;top:1262px;font:40px La;color:'+RD,'Max 2%');
+ photo(par,'arms_crossed',1020,'left:-70px;top:850px');
+ el(par,'left:640px;top:1430px;transform:rotate(-8deg)','2% Rule','stamp');
+}
+const act=(par,txt,x,y,fs,s,cls='',how='pop')=>{const w=el(par,`left:0;width:1080px;top:${y}px;text-align:center;font-size:${fs}px;white-space:nowrap`,`<span style="display:inline-block">${txt}</span>`,'se '+cls);const i=w.firstChild;w.style.left=x+'px';
+ on(t=>{const k=p(t,s(),how=='slam'?.32:.45);i.style.opacity=k>0?cl(k*4):0;const idle=Math.sin((t-s())*3+x)*5*cl((t-s()-.5)*2);
+  i.style.transform=how=='slam'?`scale(${1+2.4*(1-out(k))})`:how=='drop'?`translateY(${-420*(1-back(k))+idle}px) rotate(${-14*(1-back(k))}deg)`:how=='spin'?`rotate(${-180*(1-back(k))}deg) scale(${back(k)})`:how=='side'?`translateX(${-900*(1-back(k))}px) skewX(${18*(1-out(k))}deg)`:`translateY(${idle}px) scale(${back(k)})`});return i};
+const cross=(par,d1,d2,s,w=24)=>{const q=svg(par,`<path d="${d1}" fill="none" stroke="#C42626" stroke-width="${w}" stroke-linecap="round"/><path d="${d2}" fill="none" stroke="#C42626" stroke-width="${w}" stroke-linecap="round"/>`);drawK(q.children[0],s,.22);drawK(q.children[1],()=>s()+.18,.22);return q};
+const shake=(sc,s,a=12)=>on(t=>{const S0=s();if(t>S0&&t<S0+.4){const d=(1-p(t,S0,.4))*a;sc.style.transform=`translate(${d*Math.sin(t*95)}px,${d*Math.cos(t*80)}px)`}});
+const pline=(par,pts,s,e,col,w=12,dots=[])=>{let L=[0];for(let i=1;i<pts.length;i++)L.push(L[i-1]+Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]));const T=L[L.length-1];
+ const g=svg(par,`<path d="M${pts.map(a=>a.join(' ')).join('L')}" fill="none" stroke="${col}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"/>`+dots.map(i=>`<circle cx="${pts[i][0]}" cy="${pts[i][1]}" r="15" fill="${RD}"/>`).join(''));
+ const q=g.children[0];q.setAttribute('pathLength',1);q.style.strokeDasharray='1 1';
+ on(t=>{const x=io(p(t,s(),e()-s()));q.style.strokeDashoffset=1-x;q.style.opacity=x>0?1:0;dots.forEach((i,j)=>{const c=g.children[1+j],k=back(cl((x*T-L[i])/40));c.setAttribute('r',15*k);c.style.opacity=k>0?1:0})});return g};
+// time-deferred helpers (K is filled at init)
+const k=i=>()=>K[i];const kk=(i,d)=>()=>K[i]+d;
+const popK=(e,s,d=.45,rot=0)=>on(t=>{const x=p(t,s(),d);e.style.opacity=x>0?1:0;e.style.transform=`rotate(${rot}deg) scale(${back(x)})`});
+const slamK=(e,s,rot=-8)=>on(t=>{const x=p(t,s(),.35);e.style.opacity=x>0?cl(x*3):0;e.style.transform=`rotate(${rot}deg) scale(${1+2.2*(1-out(x))})`});
+const riseK=(e,s,d=.5,dx=0,dy=70)=>on(t=>{const x=p(t,s(),d),b=back(x);e.style.opacity=cl(x*4);e.style.transform=`translate(${dx*(1-b)}px,${dy*(1-b)}px)`});
+const drawK=(q,s,d)=>{q.setAttribute('pathLength',1);q.style.strokeDasharray='1 1';on(t=>{const x=io(p(t,s(),d));q.style.strokeDashoffset=1-x;q.style.opacity=x>0?1:0})};
+const mkK=(a,b,f=1)=>{const d=document.createElement('div');d.className='sc';S.appendChild(d);on(t=>{const A0=a(),B0=b();const v=t>=A0&&t<B0;d.style.display=v?'':'none';if(v&&f)d.style.transform=`scale(${1+.03*io(p(t,A0,B0-A0))})`});return d};
+const hdr=(par,phases)=>{const h=el(par,'top:392px;font-size:80px','','c se');on(t=>{let cur=phases[0];phases.forEach(ph=>{if(t>=ph[0]())cur=ph});h.innerHTML=cur[1];h.style.transform=`scale(${.7+.3*back(p(t,cur[0](),.4))})`});return h};
+
+
+const T0=mk(0,1.3,0);thumb(T0);
+
+// ---- hook: how much risk? all in? STOP
+const Hk=mkK(()=>.7,kk(11,-.05));const hp=el(Hk,'inset:0','','paper');hp.style.position='absolute';
+act(Hk,'एक Trade में…',0,420,110,k(1),'','drop');
+act(Hk,'कितना Risk?',0,570,140,k(4),'g','side');
+const hc=el(Hk,'left:70px;top:780px;width:640px;height:230px','','card');popK(hc,k(7),.45);
+el(hc,'left:0;top:20px;width:628px;text-align:center;font-size:56px;color:#5d5546','पूरा पैसा दाँव पर?');
+const hn=el(hc,'left:0;top:92px;width:628px;text-align:center;font-size:100px','₹10,000','se');
+const hx=cross(Hk,'M780 820L980 980','M980 820L780 980',k(10),24);
+const hs=el(Hk,'left:380px;top:1010px;font-size:96px;transform:rotate(-6deg)','रुको!','stamp');slamK(hs,k(10),-6);
+on(t=>{const x=io(p(t,.7,.6));Hk.style.clipPath=x>=1?'none':`polygon(${1080-1300*x+110}px 0,1080px 0,1080px 1920px,${1080-1300*x}px 1920px)`});
+shake(Hk,k(10),16);
+
+// ---- cricket: batsman guards the wicket
+const Cr=mkK(kk(11,-.05),kk(21,-.05));
+hdr(Cr,[[kk(11,-.05),'<span class=g>Cricket</span> सोचो'],[k(18),'Wicket <span class=g>बचाओ</span>']]);
+const fld=svg(Cr,`<path d="M80 1120H1000" stroke="#b9ad92" stroke-width="6"/>
+<g stroke="#181614" stroke-width="12" stroke-linecap="round"><path d="M260 1115V880"/><path d="M300 1115V880"/><path d="M340 1115V880"/></g><path d="M250 872H350" stroke="${RD}" stroke-width="10" stroke-linecap="round"/>
+<g id=bat><rect x="-22" y="-250" width="44" height="190" rx="14" fill="#E3B23C" stroke="#181614" stroke-width="7"/><rect x="-10" y="-330" width="20" height="90" rx="6" fill="#181614"/></g>
+<circle id=ball r="24" fill="${RD}" stroke="#181614" stroke-width="5"/><path id=sm d="M-14 -4Q0 6 14 -4" stroke="#F7F0DE" stroke-width="3" fill="none"/>`);
+on(t=>{const a=K[15],b=K[18];const bx=fld.querySelector('#ball'),bt=fld.querySelector('#bat');
+ const hit=t>=b;let x,y;
+ if(!hit){const q=p(t,a,b-a);x=980-560*q;y=760+300*q-300*q*q*.9; }else{const q=out(p(t,b,.9));x=420+520*q;y=1000-380*q;}
+ bx.setAttribute('cx',x);bx.setAttribute('cy',y);bx.style.opacity=t>a?1:0;
+ const sw=hit?-35*Math.sin(Math.PI*p(t,b-.05,.5)):0;bt.setAttribute('transform',`translate(430 1115) rotate(${-10+sw})`);
+ fld.style.opacity=p(t,K[11]-.05,.3)});
+const ok=el(Cr,'left:560px;top:880px;font-size:80px;color:'+GR,'✓ बच गया!','se');popK(ok,kk(19,.1));
+const c1t=el(Cr,'top:1140px;font-size:46px;color:#5d5546','एक Ball पर सब नहीं लुटाता','c');riseK(c1t,k(14));
+
+// ---- 2% rule: 100 boxes, 2 red
+const Ru=mkK(kk(21,-.05),kk(40,-.05),0);
+hdr(Ru,[[kk(21,-.05),'सिंपल है'],[k(24),'<span class=g>2%</span> Rule'],[k(30),'Max Loss = <span class=r>₹200</span>']]);
+const rn=el(Ru,'top:510px;font-size:96px','','c se');
+on(t=>{const x=p(t,K[27],.35);rn.style.opacity=x>0?1:0;rn.innerHTML='₹'+Math.round(10000*out(p(t,K[27],.8))).toLocaleString('en-IN')+' <span style="font-size:60px;color:#5d5546">पूँजी</span>';rn.style.transform=`scale(${back(x)})`});
+let gh='';for(let i=0;i<100;i++){const r=Math.floor(i/10),c=i%10;gh+=`<rect id=q${i} x="${290+c*52}" y="${650+r*50}" width="44" height="42" rx="6" fill="${GR}" opacity="0"/>`}
+const grid=svg(Ru,gh);
+on(t=>{for(let i=0;i<100;i++){const q=grid.querySelector('#q'+i);const s=K[28]+i*.012;const x=p(t,s,.2);q.setAttribute('opacity',cl(x)*.85);
+ const red=i>=98&&t>=K[34];q.setAttribute('fill',red?RD:GR);if(red){const k2=back(p(t,K[34]+(i-98)*.15,.35));q.setAttribute('transform',`translate(${(290+(i%10)*52+22)*(1-k2)} ${(650+9*50+21)*(1-k2)}) scale(${k2})`)}}});
+const rc=svg(Ru,`<circle cx="860" cy="1121" r="70" fill="none" stroke="${RD}" stroke-width="8"/>`);drawK(rc.children[0],kk(34,.3),.4);
+const rl=el(Ru,'left:560px;top:1180px;font-size:62px;color:'+RD+';background:#F7F0DEee;padding:0 12px','','se');
+on(t=>{const x=p(t,K[38],.3);rl.style.opacity=x>0?1:0;rl.textContent='2 डिब्बे = ₹'+Math.round(200*out(p(t,K[38],.6)))});
+
+// ---- numbers: ₹100 share, stop ₹95, 40 shares, loss ₹200, 5 losses -> ₹9,000
+const Nm=mkK(kk(40,-.05),kk(64,-.05),0);
+const yP=v=>640+(102-v)*60;
+hdr(Nm,[[kk(40,-.05),'<span class=g>₹100</span> का Share'],[k(46),'Stop <span class=r>₹95</span>'],[k(48),'Risk = <span class=r>₹5</span> / Share'],[k(54),'₹200 ÷ ₹5 = <span class=g>40 Share</span>'],[k(57),'Loss = <span class=r>₹200</span>']]);
+const ax=svg(Nm,`<path d="M110 560V1130H1010" fill="none" stroke="#181614" stroke-width="5"/><path id=s95 d="M110 ${yP(95)}H1010" stroke="${RD}" stroke-width="7" stroke-dasharray="22 14"/><path id=s100 d="M110 ${yP(100)}H1010" stroke="#b9ad92" stroke-width="4" stroke-dasharray="8 10"/>`);
+drawK(ax.querySelector('#s95'),kk(46,.1),.6);
+const l100=el(Nm,`left:880px;top:${yP(100)-58}px;font:38px La;color:#5d5546`,'₹100');riseK(l100,k(43),.4,0,20);
+const l95=el(Nm,`left:880px;top:${yP(95)+8}px;font:38px La;color:${RD}`,'₹95 Stop');riseK(l95,k(47),.4,0,20);
+const br=svg(Nm,`<path id=rk d="M700 ${yP(100)}V${yP(95)}" stroke="${RD}" stroke-width="10" stroke-linecap="round"/><path d="M675 ${yP(100)}H725M675 ${yP(95)}H725" stroke="${RD}" stroke-width="6" id=rk2 />`);
+drawK(br.querySelector('#rk'),k(51),.5);on(t=>br.querySelector('#rk2').style.opacity=t>K[51]+.3?1:0);
+const r5=el(Nm,`left:740px;top:${(yP(100)+yP(95))/2-40}px;font-size:60px;color:${RD};background:#F7F0DEcc;padding:0 8px`,'₹5','se');popK(r5,kk(51,.3));
+const g0=pline(Nm,[[130,yP(100)],[230,yP(101.2)],[330,yP(99.5)],[430,yP(100.6)]],k(43),k(45),'#181614',12);const g1=pline(Nm,[[430,yP(100.6)],[530,yP(98)],[620,yP(96.4)],[700,yP(95)]],k(57),k(59),'#181614',12);
+const ex=svg(Nm,`<circle cx="700" cy="${yP(95)}" r="46" fill="none" stroke="${RD}" stroke-width="9"/>`);drawK(ex.children[0],k(59),.4);
+on(t=>{const lt=t>K[57]-.1;r5.style.visibility=lt?'hidden':'';br.style.visibility=lt?'hidden':''});
+const sh=el(Nm,'left:300px;top:1390px;width:350px;height:150px;border-color:'+GR,'','card');popK(sh,k(55));
+el(sh,'left:0;top:6px;width:348px;text-align:center;font-size:36px;color:'+GR,'Share');
+const v0=el(sh,'left:0;top:54px;width:348px;text-align:center;font-size:66px;color:'+GR,'','se');
+const lc=el(Nm,'left:690px;top:1390px;width:360px;height:150px;border-color:'+RD,'','card');popK(lc,kk(60,.1));
+el(lc,'left:0;top:6px;width:348px;text-align:center;font-size:36px;color:'+RD,'Stop लगा, Loss');
+const v1=el(lc,'left:0;top:54px;width:348px;text-align:center;font-size:66px;color:'+RD,'','se');
+on(t=>{v0.textContent=Math.round(40*out(p(t,K[55],.6)));v1.textContent='−₹'+Math.round(200*out(p(t,K[61],.7)))});
+// 5 losses
+const Fv=mkK(kk(64,-.05),kk(72,-.05),0);
+hdr(Fv,[[kk(64,-.05),'<span class=r>5</span> Trade गलत?'],[k(67),'फिर भी <span class=g>₹9,000</span> बचे']]);
+for(let i=0;i<5;i++){const e=el(Fv,`left:${70+i*192}px;top:560px;width:172px;height:130px;font-size:46px;line-height:122px;text-align:center;color:${RD};border-color:${RD}`,'−₹200','card se');popK(e,kk(64,.1+i*.16),.4,i%2?3:-3)}
+const fn=el(Fv,'top:780px;font-size:170px;color:'+GR,'','c se');
+on(t=>{const x=p(t,K[68],.3);fn.style.opacity=x>0?1:0;fn.textContent='₹'+(Math.round((10000-1000*out(p(t,K[68],1.0)))/10)*10).toLocaleString('en-IN');fn.style.transform=`scale(${back(x)})`});
+const fs=el(Fv,'left:330px;top:1040px;font-size:70px;transform:rotate(-5deg);border-color:'+GR+';color:'+GR,'Game चालू','stamp');slamK(fs,kk(71,.05),-5);
+shake(Fv,kk(71,.05),10);
+
+// ---- myth
+const My=mkK(kk(72,-.05),kk(86,-.05),0);
+hdr(My,[[kk(72,-.05),'सबसे बड़ी <span class=r>गलतफ़हमी</span>'],[k(81),'₹200 = <span class=r>Loss</span>, खरीद नहीं']]);
+const mq=el(My,'left:90px;top:560px;width:760px;height:210px','','card');popK(mq,kk(74,-.1),.4);
+el(mq,'left:0;top:22px;width:748px;text-align:center;font-size:70px;line-height:1.35','“₹200 का ही<br>Share खरीदो”','se');
+const mx=cross(My,'M880 600L1020 730','M1020 600L880 730',k(80),20);
+const ms=el(My,'left:270px;top:850px;font-size:96px','गलतफ़हमी!','stamp');slamK(ms,k(80));
+shake(My,k(80),14);
+const m1=el(My,'left:110px;top:620px;width:400px;height:300px;border-color:'+GR,'','card');riseK(m1,k(81),.5,-600,0);
+el(m1,'left:0;top:30px;width:388px;text-align:center;font-size:48px;color:'+GR,'खरीद');
+el(m1,'left:0;top:110px;width:388px;text-align:center;font-size:96px;color:'+GR,'₹4,000','se');
+el(m1,'left:0;top:240px;width:388px;text-align:center;font-size:32px;color:#5d5546','40 × ₹100');
+const m2=el(My,'left:570px;top:620px;width:400px;height:300px;border-color:'+RD,'','card');riseK(m2,k(83),.5,600,0);
+el(m2,'left:0;top:30px;width:388px;text-align:center;font-size:48px;color:'+RD,'Max Loss');
+el(m2,'left:0;top:110px;width:388px;text-align:center;font-size:96px;color:'+RD,'₹200','se');
+el(m2,'left:0;top:240px;width:388px;text-align:center;font-size:32px;color:#5d5546','40 × ₹5');
+const mc=svg(My,`<ellipse cx="770" cy="770" rx="190" ry="110" fill="none" stroke="${RD}" stroke-width="8"/>`);drawK(mc.children[0],kk(84,.1),.45);
+on(t=>{const a=t>K[81]-.05;[mq,mx,ms].forEach(e=>e.style.visibility=a?'hidden':'');[m1,m2,mc].forEach(e=>e.style.visibility=a?'':'hidden')});
+
+// ---- news
+const Nw=mkK(kk(86,-.05),kk(101,-.05));
+const wt=el(Nw,'left:330px;top:385px;font-size:54px;transform:rotate(-3deg)','ताज़ा खबर','stamp');popK(wt,kk(86,.05),.4,-3);
+const w0=el(Nw,'top:520px;font-size:70px','Moneylife · 30 Dec','c se');riseK(w0,kk(87,.1));
+const w1=el(Nw,'top:630px;font-size:76px','<span class=g>Patanjali Foods</span>','c se');riseK(w1,k(91));
+const wn=el(Nw,'top:735px;font-size:140px;color:'+RD,'','c se');
+on(t=>{const x=p(t,K[98],.35);wn.style.opacity=x>0?1:0;wn.textContent='−'+Math.round(23*out(p(t,K[98],.9)))+'%';wn.style.transform=`scale(${back(x)})`});
+const BB=1150,HH=170;const bars=svg(Nw,`<rect id=b1 x="250" y="${BB-HH}" width="230" height="${HH}" fill="${GR}"/><rect id=b2 x="600" y="${BB-HH}" width="230" height="${HH}" fill="${RD}"/>`);
+const bl1=el(Nw,`left:250px;top:${BB-HH-50}px;width:230px;text-align:center;font:38px La;color:${GR}`,'₹297');
+const bl2=el(Nw,'left:600px;width:230px;text-align:center;font:38px La;color:'+RD,'₹228');
+const d1=el(Nw,`left:250px;top:${BB+8}px;width:230px;text-align:center;font-size:32px;color:#5d5546`,'29 Dec');
+const d2=el(Nw,`left:600px;top:${BB+8}px;width:230px;text-align:center;font-size:32px;color:#5d5546`,'30 Dec');
+on(t=>{const g=out(p(t,K[94],.5));const g2=out(p(t,K[98]+.1,.7));const b1=bars.querySelector('#b1'),b2=bars.querySelector('#b2');
+ b1.setAttribute('height',HH*g);b1.setAttribute('y',BB-HH*g);const h2=HH*(1-(69/297)*g2);b2.setAttribute('height',h2*g);b2.setAttribute('y',BB-h2*g);bl1.style.opacity=d1.style.opacity=g;const sh2=cl(p(t,K[98]-.25,.25));b2.style.opacity=d2.style.opacity=sh2;bl2.style.opacity=g2;bl2.style.top=(BB-h2-50)+'px'});
+const wq=el(Nw,'left:120px;width:960px;top:1380px;font-size:50px;color:'+RD,'सारा पैसा इसी एक Trade में होता?','c se');popK(wq,kk(100,.25));
+const ws=el(Nw,'left:280px;width:760px;top:1470px;font-size:32px;color:#5d5546','स्रोत: Moneylife · 30 Dec 2026 · NSE close','c');riseK(ws,kk(87,.4));
+
+// ---- formula
+const Fm=mkK(kk(101,-.05),kk(112,-.05),0);
+const fm0=el(Fm,'top:392px;font-size:84px','याद रखो','c se r');popK(fm0,k(102));
+const fc=el(Fm,'left:90px;top:540px;width:900px;height:560px','','card');popK(fc,kk(102,.3),.4);
+act(Fm,'Share =',0,570,120,k(104),'g','side');act(Fm,'₹200',0,710,110,k(106),'r','drop');act(Fm,'÷',0,830,90,k(108),'','spin');act(Fm,'(खरीद − Stop)',0,930,104,k(109),'','drop');
+const fe=el(Fm,'top:1120px;font-size:52px;color:#5d5546','₹200 ÷ (₹100 − ₹95) = 40 Share','c se');riseK(fe,kk(111,.35),.4,0,30);
+
+// ---- IQ
+const Q=mkK(kk(112,-.05),()=>OS);
+const q0=el(Q,'left:300px;top:380px;font-size:72px','दिमाग़ी सवाल','stamp');slamK(q0,k(113),-5);
+const q1=el(Q,'top:530px;font-size:64px;line-height:1.4','<span class=g>₹20,000</span> · 2% Rule','c se');riseK(q1,k(116));
+const q2=el(Q,'top:630px;font-size:60px;line-height:1.4','एक Trade में Max <span class=r>Loss?</span>','c se');riseK(q2,k(121));
+[['A','₹200',128],['B','₹400',131],['C','₹2,000',134]].forEach(([a,b,i],j)=>{const e=el(Q,`left:230px;top:${790+j*124}px;width:620px;height:108px;font-size:64px;line-height:116px;padding-left:130px;font-family:Se`,`<span style="position:absolute;left:18px;top:9px;width:78px;height:78px;border-radius:50%;background:#181614;color:#fff;text-align:center;font:48px/78px La">${a}</span>${b}`,'card');riseK(e,k(i),.55,-1000,0)});
+const QH=()=>E[136]+.05;
+const qr=svg(Q,'<circle cx="905" cy="470" r="62" fill="#FFFCF3" stroke="#E8DEC4" stroke-width="14"/><circle id=k cx="905" cy="470" r="62" fill="none" stroke="#C42626" stroke-width="14" transform="rotate(-90 905 470)" pathLength="1" stroke-dasharray="1 1"/><text id=n x="905" y="491" text-anchor="middle" font-family="La" font-size="60" fill="#181614"></text>');
+on(t=>{const s=QH();const v=t>=s;qr.style.opacity=v?1:0;const x=p(t,s,3);qr.querySelector('#k').style.strokeDashoffset=x;qr.querySelector('#n').textContent=Math.max(1,Math.ceil(3-3*x))});
+// ---- outro
+const O=mkK(()=>OS,()=>ZS+.6,0);
+const o1=el(O,'top:400px;font-size:84px','रोज़ की Daily News','c se');popK(o1,()=>OS+.1);
+const or=svg(O,'<defs><linearGradient id=gr><stop offset="0" stop-color="#C42626"/><stop offset="1" stop-color="#16804A"/></linearGradient><clipPath id=cc><circle cx="540" cy="760" r="172"/></clipPath></defs><circle cx="540" cy="760" r="200" fill="none" stroke="url(#gr)" stroke-width="18" stroke-dasharray="120 24" id=sr /><circle cx="540" cy="760" r="172" fill="#DDEBDD"/><image href="point_side_smile.png" x="350" y="590" width="380" clip-path="url(#cc)"/>');
+on(t=>or.querySelector('#sr').setAttribute('transform',`rotate(${(t-50)*50} 540 760)`));
+el(O,'top:985px;font:46px La','@trade_saurabh','c');
+const o2=el(O,'left:330px;top:1070px;width:420px;height:108px;font-size:58px;line-height:102px;background:var(--r)','Follow करो','btn');popK(o2,k(148));
+on(t=>{const s=K[148]+.5;if(t>=s){const y=t<s+.25;o2.textContent=y?'Follow करो':'Following';o2.style.background=y?'var(--r)':'var(--g)';o2.style.transform=`scale(${1-.09*Math.sin(Math.PI*p(t,s+.1,.3))})`}});
+const o3=el(O,'top:1210px;font-size:76px','और Story देखो','c se');popK(o3,k(151));
+// ---- loop page
+const Z=mkK(()=>ZS,()=>99,0);el(Z,'inset:0','','paper').style.position='absolute';thumb(Z);
+on(t=>{const x=io(p(t,ZS,.6));Z.style.clipPath=x>=1?'none':`polygon(${1080-1300*x+110}px 0,1080px 0,1080px 1920px,${1080-1300*x}px 1920px)`});
+
+// ---- masthead over everything
+el(S,'','<b>बाज़ार अख़बार</b><i></i><i></i>','c').id='mast';el(S,'','बेसिक क्लास<span>@trade_saurabh</span>').id='strip';
+// ---- coin mascot
+const co=svg(S,`<g id=co><ellipse cx="0" cy="106" rx="70" ry="10" fill="#0002"/><path d="M-34 78V104M34 78V104" stroke="#181614" stroke-width="10" stroke-linecap="round"/><g id=arms></g><circle r="88" fill="#E3B23C" stroke="#181614" stroke-width="8"/><circle r="68" fill="none" stroke="#B8860B" stroke-width="5"/><path d="M-74-62Q0-122 74-62L62-42Q0-92-62-42Z" fill="#C42626" stroke="#181614" stroke-width="6" stroke-linejoin="round"/><g id=face></g></g>`);
+const mood=t=>t<K[10]?'o':t<K[12]?'x':t<K[20]?'t':t<K[22]?'h':t<K[34]?'t':t<K[41]?'h':t<K[57]?'t':t<K[64]?'h':t<K[67]?'o':t<K[73]?'j':t<K[80]?'t':t<K[81]?'x':t<K[87]?'t':t<K[98]?'o':t<K[102]?'x':t<K[113]?'j':t<OS?'t':'j';
+on(t=>{co.style.opacity=t>1.0&&t<ZS+.1?1:0;const m=mood(t),bl=(t%3.1)<.12?.12:1;const ey=m=='o'?17:12;
+ const arm=m=='x'?'M-84 10Q-130-60-58-74M84 10Q130-60 58-74':m=='j'?'M-84 0L-128-56M84 0L128-56':m=='t'?'M-84 20L-118 50M84 24Q110 70 26 60':m=='o'?'M-84 6L-126-14M84 6L126-14':'M-84 20L-118 50M84 6L130-30';
+ co.querySelector('#arms').innerHTML=`<path d="${arm}" fill="none" stroke="#181614" stroke-width="10" stroke-linecap="round"/>`;
+ const mouth={o:'<ellipse cx="0" cy="42" rx="15" ry="19" fill="#181614"/>',h:'<path d="M-28 32Q0 60 28 32" fill="none" stroke="#181614" stroke-width="8" stroke-linecap="round"/>',j:'<path d="M-32 28Q0 78 32 28Z" fill="#181614"/>',t:'<path d="M-18 42L20 36" stroke="#181614" stroke-width="8" stroke-linecap="round"/>',x:'<path d="M-26 50Q0 24 26 50" fill="none" stroke="#181614" stroke-width="8" stroke-linecap="round"/>'}[m];
+ co.querySelector('#face').innerHTML=(m=='x'?'<path d="M-42-14L-20 6M-20-14L-42 6M20-14L42 6M42-14L20 6" stroke="#181614" stroke-width="8" stroke-linecap="round"/>':`<ellipse cx="-30" cy="-4" rx="${ey*.8}" ry="${ey*bl}" fill="#181614"/><ellipse cx="30" cy="-4" rx="${ey*.8}" ry="${ey*bl}" fill="#181614"/>`)+mouth;
+ const hop=m=='j'?Math.abs(Math.sin(t*6))*22:Math.sin(t*3)*5;const s=back(p(t,1.0,.5));
+ co.querySelector('#co').setAttribute('transform',`translate(${160+(m=='x'?Math.sin(t*50)*5:0)} ${1560-hop}) scale(${s*1.0})`)});
+// ---- captions
+const C=el(S,'','','c');C.id='cap';let CAP=[];
+on(t=>{const L=CAP.find((l,i)=>t>=l[0][0]-.05&&t<(CAP[i+1]?CAP[i+1][0][0]-.05:OS));if(!L||t<.75||t>OS){C.innerHTML='';return}
+ C.innerHTML='<div>'+L.map((w,i)=>{const n=L[i+1]?L[i+1][0]:1e9;const c=t<w[0]?'#a89d86':t<Math.min(n,w[1]+.25)?'#B8860B':'#181614';return `<span style="color:${c}">${w[2]}</span>`}).join('')+'</div>'});
+const P=el(S,'');P.id='prog';on(t=>P.style.width=1080*cl(t/TE)+'px');
+window.go=t=>A.forEach(f=>f(t));
+window.init=async c=>{CAP=c.CAP;K=c.K;E=c.E;OS=c.OS;ZS=c.ZS;TE=c.TE;await document.fonts.load('20px Se','अ');await document.fonts.load('20px Sa','अ');await document.fonts.load('20px La','a');await Promise.all([...document.images].map(i=>i.decode()));go(0)};
+</script>
