@@ -1,0 +1,19 @@
+{
+  "slot": "afternoon",
+  "date_hi": "2 जनवरी 2027 · शनिवार",
+  "kicker": "AUTO SALES",
+  "headline": "गाड़ियों की बंपर बिक्री",
+  "headline_accent": "Royal Enfield का रिकॉर्ड",
+  "stats": [
+    {"label": "Royal Enfield (दिसंबर)", "value": "1,51,474", "change": "46%", "dir": "up"},
+    {"label": "Mahindra (कुल)", "value": "1,10,940", "change": "29%", "dir": "up"},
+    {"label": "Hyundai (कुल)", "value": "66,129", "change": "12.7%", "dir": "up"}
+  ],
+  "points": [
+    "Royal Enfield ने एक महीने में अब तक की सबसे ज़्यादा बाइक बेचीं",
+    "बिक्री बढ़ी = कमाई बढ़ने की उम्मीद, सोमवार को ऑटो शेयरों पर नज़र",
+    "1 जनवरी से कई कंपनियों ने गाड़ियों के दाम भी बढ़ा दिए हैं"
+  ],
+  "learn": {"term": "YoY", "meaning": "Year on Year — पिछले साल के इसी महीने से तुलना। जैसे दिसंबर 2026 बनाम दिसंबर 2025।"},
+  "source": "स्रोत: Upstox (कंपनियों का डेटा) · 1 Jan 2027, 12:58 PM"
+}
